@@ -1,30 +1,17 @@
-
-
 ## Selected Problems
 
-Based on the exploration phase conducted during O1 and the discussion of problems in class, our team selected the following four problems to further analyze during MS2. These problems were chosen due to their relevance to the university context, the possibility of conducting meaningful interviews, and their potential to be explored through Design Thinking methodologies.
+Following our exploration in phase O1 and class discussions, our team has chosen four specific problems to analyze further in MS2. We selected these issues because they are genuinely relevant to our campus reality, they offer great opportunities for conducting meaningful interviews, and they fit well with Design Thinking methodologies.
 
+## Problem 1 – Food Waste on Campus
+Every day, students and food vendors across the university generate a substantial amount of waste. Too often, food gets thrown away due to overproduction, tight schedules, or simple logistical disconnects, even when it’s still perfectly good to eat. Most students aren't aware of the scale of this waste or simply don't have better alternatives to avoid it. Basically, it’s a visibility problem: there is surplus food and there are people who would eat it, but the current system fails to connect them efficiently.
 
+## Problem 2 – University Marketplace for Academic Materials
+ We constantly buy expensive materials—textbooks, calculators, lab coats, and specific tools—that we only need for a single semester. Once the course is over, these items usually sit gathering dust while other students are forced to buy them new. Because there isn't a trusted, central marketplace at the university for this, students have to rely on disorganized chats or word-of-mouth. It makes buying and selling secondhand supplies frustratingly inefficient and unreliable.
 
-### Problem 1 – Food Waste on Campus
+## Problem 3 – Used Clothes and Reuse within the University Community
 
-Students and food providers around the university generate a significant amount of food waste on a daily basis. Many times, food is discarded due to overproduction, time constraints, or lack of coordination, even when it is still suitable for consumption. Students are often unaware of how much food is wasted or do not have access to alternatives that could reduce this waste. This situation reflects inefficiencies in food consumption habits and limited visibility of surplus food within the campus environment.
+Students frequently update their wardrobes due to shifting styles, weather changes, or just personal preference. This leaves a lot of clothes that are in great condition but are no longer being worn. On the flip side, many students are on a budget and would welcome affordable clothing options. Right now, the campus lacks an easy, accessible way to reuse, swap, or donate these items, which means we are missing a huge opportunity to reduce waste and build a more sustainable community culture.
 
+## Problem 4 – Student Brigade and Emergency Situations at Uniandes
 
-### Problem 2 – University Marketplace for Academic Materials
-
-University students frequently purchase academic materials such as textbooks, calculators, lab equipment, and course-specific tools that are only used for a short period of time. After completing a course, these items often remain unused, while other students need to buy the same materials again. The absence of a structured and trusted marketplace within the university leads students to rely on informal channels, which are often disorganized and unreliable, making the exchange of academic materials inefficient.
-
-
-
-### Problem 3 – Used Clothes and Reuse within the University Community
-
-Students regularly update their wardrobes due to changes in personal style, climate, or lifestyle, resulting in clothes that are still in good condition but no longer used. At the same time, other students may face economic constraints or lack access to affordable clothing options. The university environment lacks a clear and accessible mechanism to facilitate the reuse, exchange, or donation of clothing, contributing to unnecessary waste and missed opportunities for community-based sustainability.
-
-
-
-### Problem 4 – Student Brigade and Emergency Situations at Uniandes
-
-Students at Universidad de los Andes experience uncertainty and stress during emergency situations on campus due to unclear communication channels and lack of immediate guidance. Although a student brigade exists, many students do not know how to quickly report an emergency, who has already been notified, or whether help is on the way. This lack of visibility and feedback leads to confusion, delayed reactions, and reduced trust in the emergency response process, particularly during medical or safety-related incidents where time and clarity are critical.
-
-
+When an emergency happens on campus, students often feel unsure and stressed because communication isn't clear enough. Even though we have a student brigade, most people don't know how to report an incident quickly, who has been notified, or if help is actually coming. This lack of immediate feedback creates confusion and slows down reactions. In medical or safety emergencies where seconds count, this uncertainty damages trust in the response process just when students need to feel safe the most.
