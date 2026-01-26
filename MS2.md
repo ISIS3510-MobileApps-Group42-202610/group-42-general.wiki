@@ -15,3 +15,8 @@ Students frequently update their wardrobes due to shifting styles, weather chang
 ## Problem 4 – Student Brigade and Emergency Situations at Uniandes
 
 When an emergency happens on campus, students often feel unsure and stressed because communication isn't clear enough. Even though we have a student brigade, most people don't know how to report an incident quickly, who has been notified, or if help is actually coming. This lack of immediate feedback creates confusion and slows down reactions. In medical or safety emergencies where seconds count, this uncertainty damages trust in the response process just when students need to feel safe the most.
+
+
+
+
+
