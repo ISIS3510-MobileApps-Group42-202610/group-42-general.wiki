@@ -24,25 +24,40 @@ When an emergency happens on campus, students often feel unsure and stressed bec
 
 
 ### Interview Structure -Esteban H Problem 3:
-
-
-### Objective: 
-Validate clothing waste problem and explore reuse platform interest.
+Interviewer: Esteban Hernández  
+Interviewee: David Zapata (University Student)  
+Date: January 30, 2026  
+Objective: Validate clothing donation habits and interest in campus exchange platform.
 
 | Question | Purpose |
 |----------|---------|
-| 1. Have you discarded or donated clothes in the last 6 months? | Establish frequency |
-| 2. What did you do with those clothes? | Understand current alternatives |
-| 3. Would you use a campus-based app to swap or sell clothes? | Gauge interest |
-| 4. What features would motivate you? | Identify drivers |
-| 5. What would be your main concern? | Identify barriers |
-| 6. Where would you prefer to exchange items? | Define logistics |
-| 7. How often do you buy new clothes per semester? | Understand consumption |
+| 1. Have you donated or discarded clothes in the last 6 months? |Understand the donation frequency |
+| 2. Have you considered changing this habit? | Explore possibilities to adopt new methods |
+| 3. Would you be interested in a campus app for clothes swapping? | Validate interest in digital solution |
+| 4. What features would you like in such an app? | Identify key app requirements |
+| 5. Where on campus would you prefer to exchange clothes? | Determine physical logistics |
+| 6. How often do you buy new clothes? | Understand consumption patterns |
+
 
 ### Audio: 
+
+Link audio & VIDEO (Into this sharepoint, you will see the corresponding video & the audio about the interview done by me (Esteban Hernandez), please open it with a Uniandes account :)
+
+https://uniandes-my.sharepoint.com/:f:/g/personal/ea_hernandezs1_uniandes_edu_co/IgDvr8EQ6ZzfQ4SaQc_JiMVhAfy6uqNSymh3TtScNhEFt1I?e=JB0tMB
 
 ### Key Insights: 
 - Students discard 5–10 items per semester.  
 - Lack of convenient on-campus donation points.  
 - Interest in app if it includes quality verification and safe exchange zones.
 
+
+### Interviewed Insights:
+- Donante regular: Donates clothes at year-end to help people in need.
+
+- High interest in the app: Would use a campus app to increase student awareness.
+
+- Features wanted: Facilidad, entendible (no mucho texto), gratuita.
+
+- Prefered ubication: ML 5to piso (lugar concurrido).
+
+- Shopping frequency: Cada 1-2 meses (consumo moderado).
