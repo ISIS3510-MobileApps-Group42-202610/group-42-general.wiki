@@ -20,3 +20,28 @@ When an emergency happens on campus, students often feel unsure and stressed bec
 
 
 
+## Interviews Structures:
+
+
+### Interview Structure -Esteban H Problem 3:
+
+
+### Objective: 
+Validate clothing waste problem and explore reuse platform interest.
+
+| Question | Purpose |
+|----------|---------|
+| 1. Have you discarded or donated clothes in the last 6 months? | Establish frequency |
+| 2. What did you do with those clothes? | Understand current alternatives |
+| 3. Would you use a campus-based app to swap or sell clothes? | Gauge interest |
+| 4. What features would motivate you? | Identify drivers |
+| 5. What would be your main concern? | Identify barriers |
+| 6. Where would you prefer to exchange items? | Define logistics |
+| 7. How often do you buy new clothes per semester? | Understand consumption |
+
+
+### Key Insights: 
+- Students discard 5–10 items per semester.  
+- Lack of convenient on-campus donation points.  
+- Interest in app if it includes quality verification and safe exchange zones.
+
