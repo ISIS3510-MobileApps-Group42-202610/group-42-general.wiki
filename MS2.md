@@ -43,7 +43,7 @@ Objective: Validate clothing donation habits and interest in campus exchange pla
 
 Link audio & VIDEO (Into this sharepoint, you will see the corresponding video & the audio about the interview done by me (Esteban Hernandez), please open it with a Uniandes account :)
 
-https://uniandes-my.sharepoint.com/:f:/g/personal/ea_hernandezs1_uniandes_edu_co/IgDvr8EQ6ZzfQ4SaQc_JiMVhAfy6uqNSymh3TtScNhEFt1I?e=JB0tMB
+[Audio](https://uniandes-my.sharepoint.com/:f:/g/personal/ea_hernandezs1_uniandes_edu_co/IgDvr8EQ6ZzfQ4SaQc_JiMVhAfy6uqNSymh3TtScNhEFt1I?e=JB0tMB)
 
 ### Key Insights: 
 - Students discard 5–10 items per semester.  
@@ -147,8 +147,8 @@ _Objective_:
 ### Audio Evidence
 
 Interview audio and video are available in the shared evidence folder (Uniandes account required):  
-https://uniandes-my.sharepoint.com/:v:/g/personal/ls_contreras_uniandes_edu_co/IQDx1PlCTXGjTYERzGLta3MiAVcC_U3rOfumt4mBRS0H48E
-
+[Audio](https://uniandes-my.sharepoint.com/:v:/g/personal/ls_contreras_uniandes_edu_co/IQDx1PlCTXGjTYERzGLta3MiAVcC_U3rOfumt4mBRS0H48E
+)
 ---
 
 ### Key Insights
@@ -170,8 +170,37 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/ls_contreras_uniandes_edu_co/I
 - **Technology Perception:** A digital tool could help, but only if students are aware it exists and trust it.
 
 
+# Situations (What / How / Why)
 
+### Interview – Student Brigade (Luis Sebastian Contreras Diaz)
 
+---
+
+### Situation 1 – Medical emergency occurs unexpectedly on campus
+- **What:** The student suddenly feels dizzy and close to fainting while attending class and has to leave the classroom urgently.
+- **How:** She feels physically weak, scared, and disoriented, focusing only on staying conscious and finding help.
+- **Why:** The lack of preparation and immediate guidance causes panic, as the student does not know how to react or who to contact during a sudden medical emergency.
+
+---
+
+### Situation 2 – Uncertainty about how to request help
+- **What:** During the emergency, the student does not know how to contact the student brigade or report the situation.
+- **How:** She feels anxious and helpless, relying on surrounding people to act instead of taking control herself.
+- **Why:** Emergency communication channels are not memorable or visible enough, especially in high-stress situations where quick decisions are required.
+
+---
+
+### Situation 3 – Waiting without feedback increases anxiety
+- **What:** After the emergency begins, the student waits for assistance without knowing if help has already been requested or is on the way.
+- **How:** Time feels extremely slow, and anxiety increases as there is no confirmation or feedback.
+- **Why:** The absence of real-time information creates uncertainty, making students feel alone and unsupported during critical moments.
+
+---
+
+### Situation 4 – Decision to seek external medical help
+- **What:** The student decides to go directly to an external hospital instead of relying on university medical services.
+- **How:** She feels that going outside the university is safer and more reliable, even though it requires additional effort.
+- **Why:** Limited trust in campus emergency response and lack of clear guidance lead students to bypass university support systems during serious medical situations.
 
 # Interview Summary (5 min. audio)
 
