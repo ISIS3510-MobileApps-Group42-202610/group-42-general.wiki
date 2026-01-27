@@ -101,3 +101,34 @@ https://uniandes-my.sharepoint.com/:f:/g/personal/ea_hernandezs1_uniandes_edu_co
 * **Trust in the System:** Believed the school cared about the students, but criticized the school's poor communication in critical moments.
 * **Application Support:** Supported the development of an application to reduce panic and increase confidence in the rescue process.
 * **Desired Features:** A clean user interface with only one button, minimal text, real-time status updates (e.g., "Emergency personnel are on their way"), and real-time location tracking.
+
+
+
+
+
+### Interview Structure - Adrian Velasquez, Problem 2:
+Interviewer: Adrian Velasquez
+Interviewee: Natalia Lopez (University Student)  
+Date: January 27, 2026  
+Objective: 
+
+| Question | Purpose |
+|----------|---------|
+| 1.  |  |
+| 2.  |  |
+| 3.  |  |
+| 4.  |  |
+| 5.  |  |
+| 6.  |  |
+
+
+#### Audio: 
+
+
+
+#### Key Insights: 
+
+
+
+#### Interviewed Insights:
+
