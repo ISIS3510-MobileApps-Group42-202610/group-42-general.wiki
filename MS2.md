@@ -61,3 +61,43 @@ https://uniandes-my.sharepoint.com/:f:/g/personal/ea_hernandezs1_uniandes_edu_co
 - Prefered ubication: ML 5to piso (lugar concurrido).
 
 - Shopping frequency: Cada 1-2 meses (consumo moderado).
+
+
+### Interview Structure - Sebastian M. Problem 4:
+**Interviewer:** Sebastian Martinez
+**Interviewee:** Maria Camila Velez (University Student)
+**Date:** January 26, 2026
+**Objective:** Validate student experiences with campus emergencies and interest in a real-time reporting system.
+
+| Question | Purpose |
+|----------|---------|
+| 1. Have you ever witnessed or experienced an emergency on campus? | Understand the student's experiences with the incidents related to the problem. |
+| 2. Did you know what to do or who to notify in that moment? | Assess the clarity of current emergency procedures. |
+| 3. Are you familiar with the official means to report emergencies? | Evaluate the effectiveness of the channels of communication given by the university. |
+| 4. How did you feel while waiting for help? | Understand the impact and perception of response time given by the university. |
+| 5. How reliable do you find the student brigade and the university's response? | Measure the trust in the current safety protocols. |
+| 6. What do you think is the main failure when an emergency occurs? | Identify specific weak points in the current solution. |
+| 7. Would you use an app to report emergencies and see real-time status? | Validate interest in a real-time solution by talking about some application to use. |
+| 8. What features should this app have to be effective? | Identify functional requirements seeked by the users |
+
+---
+
+### Audio & Video: 
+[Link to SharePoint Folder](https://uniandes-my.sharepoint.com/:u:/g/personal/s_martineza23_uniandes_edu_co/IQB4-MjwDrpwRZoPlP5oOKxyAQKNSlgevFrAgRa3zu5mbRY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=nnlveS)  
+
+---
+
+### Key Insights: 
+* **Real-time Communication Gap**: The biggest issue that we see is the lack of information and communication in real-time; students don't know if their report was received or how long help will take.
+* **Ineffectiveness of Current Protocols**: Official protocols and phone numbers are not memorable during a crisis and difficult to search.
+* **Anxiety and Uncertainty**: The wait for help feels much longer due to the lack of feedback, creating the sense of being alone during an emergency.
+
+---
+
+### Interview Insights:
+* **Personal Experience:** Witnessed a student collapse near the library. The description of the scene caused unease and confusion for everyone present.
+* **Reporting Behavior:** Didn't know the specific emergency phone number, so asked security for help as it was the quickest way.
+* **Perception of Response:** Felt the response was very slow and was uncertain whether rescuers were actually on their way.
+* **Trust in the System:** Believed the school cared about the students, but criticized the school's poor communication in critical moments.
+* **Application Support:** Supported the development of an application to reduce panic and increase confidence in the rescue process.
+* **Desired Features:** A clean user interface with only one button, minimal text, real-time status updates (e.g., "Emergency personnel are on their way"), and real-time location tracking.
