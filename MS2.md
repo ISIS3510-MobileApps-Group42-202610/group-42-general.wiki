@@ -146,7 +146,6 @@ _Objective_:
 
 ### Audio Evidence
 
-Interview audio and video are available in the shared evidence folder (Uniandes account required):  
 [Audio](https://uniandes-my.sharepoint.com/:v:/g/personal/ls_contreras_uniandes_edu_co/IQDx1PlCTXGjTYERzGLta3MiAVcC_U3rOfumt4mBRS0H48E
 )
 ---
