@@ -120,6 +120,54 @@ _Objective_:
 ### Key Insights: 
 ### Interviewed Insights
 
+## Interview Structure – Luis Sebastian Contreras Diaz, Problem 4
+
+**Interviewer:** Luis Sebastian Contreras Diaz  
+**Student Code:** 202311819  
+**Interviewee:** Laura (Systems Engineering Student)  
+**Date:** January 2026  
+**Objective:** Understand student experiences during medical emergencies on campus, their awareness of the student brigade, and perceptions of university emergency support.
+
+| Question | Purpose |
+|--------|--------|
+| Can you tell me a bit about yourself and your daily routine at the university? | Understand the interviewee’s context and presence on campus |
+| Have you experienced or witnessed any emergency situations on campus? | Identify relevant emergency experiences |
+| Can you describe what happened during that situation? | Capture a concrete medical emergency scenario |
+| How did you feel physically and emotionally during the situation? | Identify emotional and physical responses |
+| When everything started, did you know what to do or who to contact? | Assess level of preparedness |
+| Were you aware of the student brigade or university emergency services? | Evaluate awareness of existing protocols |
+| What was the most confusing or frustrating part of the experience? | Identify pain points |
+| Was there any moment when you were unsure how to act? | Understand uncertainty during emergencies |
+| What kind of support would have made you feel safer or calmer? | Identify unmet needs |
+| Do you think emergency management at the university could improve? How? | Gather improvement opportunities |
+| Would a digital tool help in these situations? Why or why not? | Understand perception of technology as support |
+
+---
+
+### Audio Evidence
+
+Interview audio and video are available in the shared evidence folder (Uniandes account required):  
+https://uniandes-my.sharepoint.com/:v:/g/personal/ls_contreras_uniandes_edu_co/IQDx1PlCTXGjTYERzGLta3MiAVcC_U3rOfumt4mBRS0H48E
+
+---
+
+### Key Insights
+
+- Students with prior medical knowledge remain calm during emergencies, while others may panic or feel lost.
+- The student brigade and emergency protocols are not well known among students.
+- The university medical center is not always perceived as useful in urgent situations.
+- Psychological emergencies are perceived as less supported than physical ones.
+- Digital tools alone are not enough; awareness and communication are critical.
+
+---
+
+### Interview Insights
+
+- **Medical Emergency:** The interviewee experienced a hypoglycemic episode on campus that led to hospitalization.
+- **Decision Making:** She chose to go directly to an external hospital instead of using university services.
+- **Protocol Awareness:** She was not aware of how to contact the student brigade.
+- **Preparedness:** Her calm response was influenced by personal and family experience with emergencies.
+- **Technology Perception:** A digital tool could help, but only if students are aware it exists and trust it.
 
 
 
