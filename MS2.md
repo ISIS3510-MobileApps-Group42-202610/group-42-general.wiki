@@ -104,31 +104,36 @@ https://uniandes-my.sharepoint.com/:f:/g/personal/ea_hernandezs1_uniandes_edu_co
 
 
 
+## Interview Structure - Adrian Velasquez, Problem 2
 
-
-## Interview Structure - Adrian Velasquez, Problem 2:
-Interviewer: Adrian Velasquez
-Interviewee: Natalia Lopez (University Student)  
-Date: January 27, 2026  
-Objective: 
+_Interviewer_: Adrian Velasquez
+_Interviewee_: Natalia Lopez (University Student)  
+_Date_: January 27, 2026  
+_Objective_: 
 
 | Question | Purpose |
 |----------|---------|
 | 1.  |  |
 | 2.  |  |
-| 3.  |  |
-| 4.  |  |
-| 5.  |  |
-| 6.  |  |
 
-
-### Audio: 
-
-
-
+### Audio 
 ### Key Insights: 
+### Interviewed Insights
 
 
 
-### Interviewed Insights:
+
+
+
+# Interview Summary (5 min. audio)
+
+
+# Journey Maps
+
+
+# Brainstorming
+
+
+# Prototype video
+
 
