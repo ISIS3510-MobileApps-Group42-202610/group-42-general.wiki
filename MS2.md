@@ -169,6 +169,9 @@ _Objective_:
 - **Technology Perception:** A digital tool could help, but only if students are aware it exists and trust it.
 
 
+
+
+# Interview Summary (5 min. audio)
 # Situations (What / How / Why)
 
 ### Interview – Student Brigade (Luis Sebastian Contreras Diaz)
@@ -200,9 +203,6 @@ _Objective_:
 - **What:** The student decides to go directly to an external hospital instead of relying on university medical services.
 - **How:** She feels that going outside the university is safer and more reliable, even though it requires additional effort.
 - **Why:** Limited trust in campus emergency response and lack of clear guidance lead students to bypass university support systems during serious medical situations.
-
-# Interview Summary (5 min. audio)
-
 
 # Journey Maps
 
