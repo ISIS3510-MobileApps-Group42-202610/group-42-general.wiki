@@ -1,4 +1,4 @@
-## Selected Problems
+# Selected Problems
 
 Following our exploration in phase O1 and class discussions, our team has chosen four specific problems to analyze further in MS2. We selected these issues because they are genuinely relevant to our campus reality, they offer great opportunities for conducting meaningful interviews, and they fit well with Design Thinking methodologies.
 
@@ -20,10 +20,10 @@ When an emergency happens on campus, students often feel unsure and stressed bec
 
 
 
-## Interviews Structures:
+# Interviews Structures:
 
 
-### Interview Structure -Esteban H Problem 3:
+## Interview Structure -Esteban H Problem 3:
 Interviewer: Esteban Hernández  
 Interviewee: David Zapata (University Student)  
 Date: January 30, 2026  
@@ -39,19 +39,19 @@ Objective: Validate clothing donation habits and interest in campus exchange pla
 | 6. How often do you buy new clothes? | Understand consumption patterns |
 
 
-#### Audio: 
+### Audio: 
 
 Link audio & VIDEO (Into this sharepoint, you will see the corresponding video & the audio about the interview done by me (Esteban Hernandez), please open it with a Uniandes account :)
 
 https://uniandes-my.sharepoint.com/:f:/g/personal/ea_hernandezs1_uniandes_edu_co/IgDvr8EQ6ZzfQ4SaQc_JiMVhAfy6uqNSymh3TtScNhEFt1I?e=JB0tMB
 
-#### Key Insights: 
+### Key Insights: 
 - Students discard 5–10 items per semester.  
 - Lack of convenient on-campus donation points.  
 - Interest in app if it includes quality verification and safe exchange zones.
 
 
-#### Interviewed Insights:
+### Interviewed Insights:
 - Donante regular: Donates clothes at year-end to help people in need.
 
 - High interest in the app: Would use a campus app to increase student awareness.
@@ -63,7 +63,7 @@ https://uniandes-my.sharepoint.com/:f:/g/personal/ea_hernandezs1_uniandes_edu_co
 - Shopping frequency: Cada 1-2 meses (consumo moderado).
 
 
-### Interview Structure - Sebastian M. Problem 4:
+## Interview Structure - Sebastian M. Problem 4:
 **Interviewer:** Sebastian Martinez
 **Interviewee:** Maria Camila Velez (University Student)
 **Date:** January 26, 2026
@@ -82,19 +82,19 @@ https://uniandes-my.sharepoint.com/:f:/g/personal/ea_hernandezs1_uniandes_edu_co
 
 ---
 
-#### Audio & Video: 
+### Audio & Video: 
 [Link to SharePoint Folder](https://uniandes-my.sharepoint.com/:u:/g/personal/s_martineza23_uniandes_edu_co/IQB4-MjwDrpwRZoPlP5oOKxyAQKNSlgevFrAgRa3zu5mbRY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=nnlveS)  
 
 ---
 
-#### Key Insights: 
+### Key Insights: 
 * **Real-time Communication Gap**: The biggest issue that we see is the lack of information and communication in real-time; students don't know if their report was received or how long help will take.
 * **Ineffectiveness of Current Protocols**: Official protocols and phone numbers are not memorable during a crisis and difficult to search.
 * **Anxiety and Uncertainty**: The wait for help feels much longer due to the lack of feedback, creating the sense of being alone during an emergency.
 
 ---
 
-#### Interview Insights:
+### Interview Insights:
 * **Personal Experience:** Witnessed a student collapse near the library. The description of the scene caused unease and confusion for everyone present.
 * **Reporting Behavior:** Didn't know the specific emergency phone number, so asked security for help as it was the quickest way.
 * **Perception of Response:** Felt the response was very slow and was uncertain whether rescuers were actually on their way.
@@ -106,7 +106,7 @@ https://uniandes-my.sharepoint.com/:f:/g/personal/ea_hernandezs1_uniandes_edu_co
 
 
 
-### Interview Structure - Adrian Velasquez, Problem 2:
+## Interview Structure - Adrian Velasquez, Problem 2:
 Interviewer: Adrian Velasquez
 Interviewee: Natalia Lopez (University Student)  
 Date: January 27, 2026  
@@ -122,13 +122,13 @@ Objective:
 | 6.  |  |
 
 
-#### Audio: 
+### Audio: 
 
 
 
-#### Key Insights: 
+### Key Insights: 
 
 
 
-#### Interviewed Insights:
+### Interviewed Insights:
 
