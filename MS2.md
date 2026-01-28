@@ -181,13 +181,10 @@ Link audio & VIDEO (Into this sharepoint, you will see the corresponding video &
 | Do you think emergency management at the university could improve? How? | Gather improvement opportunities |
 | Would a digital tool help in these situations? Why or why not? | Understand perception of technology as support |
 
----
-
 ### Audio Evidence
 
 [Audio](https://uniandes-my.sharepoint.com/:v:/g/personal/ls_contreras_uniandes_edu_co/IQDx1PlCTXGjTYERzGLta3MiAVcC_U3rOfumt4mBRS0H48E
 )
----
 
 ### Key Insights
 
@@ -196,8 +193,6 @@ Link audio & VIDEO (Into this sharepoint, you will see the corresponding video &
 - The university medical center is not always perceived as useful in urgent situations.
 - Psychological emergencies are perceived as less supported than physical ones.
 - Digital tools alone are not enough; awareness and communication are critical.
-
----
 
 ### Interview Insights
 
@@ -211,32 +206,27 @@ Link audio & VIDEO (Into this sharepoint, you will see the corresponding video &
 
 
 # Interview Summary (5 min. audio)
+
+
+
 # Situations (What / How / Why)
 
 ## Interview – Student Brigade (Luis Sebastian Contreras Diaz)
-
----
 
 ### Situation 1 – Medical emergency occurs unexpectedly on campus
 - **What:** The student suddenly feels dizzy and close to fainting while attending class and has to leave the classroom urgently.
 - **How:** She feels physically weak, scared, and disoriented, focusing only on staying conscious and finding help.
 - **Why:** The lack of preparation and immediate guidance causes panic, as the student does not know how to react or who to contact during a sudden medical emergency.
 
----
-
 ### Situation 2 – Uncertainty about how to request help
 - **What:** During the emergency, the student does not know how to contact the student brigade or report the situation.
 - **How:** She feels anxious and helpless, relying on surrounding people to act instead of taking control herself.
 - **Why:** Emergency communication channels are not memorable or visible enough, especially in high-stress situations where quick decisions are required.
 
----
-
 ### Situation 3 – Waiting without feedback increases anxiety
 - **What:** After the emergency begins, the student waits for assistance without knowing if help has already been requested or is on the way.
 - **How:** Time feels extremely slow, and anxiety increases as there is no confirmation or feedback.
 - **Why:** The absence of real-time information creates uncertainty, making students feel alone and unsupported during critical moments.
-
----
 
 ### Situation 4 – Decision to seek external medical help
 - **What:** The student decides to go directly to an external hospital instead of relying on university medical services.
@@ -244,30 +234,22 @@ Link audio & VIDEO (Into this sharepoint, you will see the corresponding video &
 - **Why:** Limited trust in campus emergency response and lack of clear guidance lead students to bypass university support systems during serious medical situations.
 
 
-### Interview – University Marketplace for Academic Materials (Adrian Velasquez)
-
----
+## Interview – University Marketplace for Academic Materials (Adrian Velasquez)
 
 ### Situation 1 – Need to buy mandatory materials at the start of the semester
 - **What:** The student receives the syllabus and realizes they must buy several mandatory items (textbooks, lab coat, calculator) within a short time frame.
 - **How:** She feels stressed and pressured by time, worried about high prices and missing the first classes without the required materials.
 - **Why:** Academic requirements are non-negotiable, and there is no clear or centralized way to find affordable secondhand options quickly.
 
----
-
 ### Situation 2 – Attempting to buy secondhand through informal channels
 - **What:** The student tries to buy used materials through WhatsApp or Facebook groups.
 - **How:** She feels frustrated and uncertain due to delayed responses, unclear availability, and unreliable sellers.
 - **Why:** Informal marketplaces lack structure, verification, and commitment, making coordination inefficient and unreliable.
 
----
-
 ### Situation 3 – Trust and safety concerns during exchanges
 - **What:** The student agrees to meet another student to exchange academic materials.
 - **How:** She feels uneasy and cautious, worrying about personal safety, meeting locations, and whether the material will match the description.
 - **Why:** There is no trust framework (profiles, ratings, verified users), forcing students to rely solely on personal judgment.
-
----
 
 ### Situation 4 – Materials left unused after the semester ends
 - **What:** After finishing the course, the student keeps the materials stored at home instead of reselling them.
