@@ -39,7 +39,7 @@ Objective: Validate clothing donation habits and interest in campus exchange pla
 | 6. How often do you buy new clothes? | Understand consumption patterns |
 
 
-[### Audio: ](https://uniandes-my.sharepoint.com/:f:/r/personal/ls_contreras_uniandes_edu_co/Documents/Septimo%20Semestre/M%C3%B3vil/Evidencias%20entrevistas?csf=1&web=1&e=hA4C9v)
+[Audio: ](https://uniandes-my.sharepoint.com/:f:/r/personal/ls_contreras_uniandes_edu_co/Documents/Septimo%20Semestre/M%C3%B3vil/Evidencias%20entrevistas?csf=1&web=1&e=hA4C9v)
 
 Link audio & VIDEO (Into this sharepoint, you will see the corresponding video & the audio about the interview done by me (Esteban Hernandez), please open it with a Uniandes account :)
 
