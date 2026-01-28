@@ -43,7 +43,6 @@ Objective: Validate clothing donation habits and interest in campus exchange pla
 
 Link audio & VIDEO (Into this sharepoint, you will see the corresponding video & the audio about the interview done by me (Esteban Hernandez), please open it with a Uniandes account :)
 
-[Audio](https://uniandes-my.sharepoint.com/:f:/g/personal/ea_hernandezs1_uniandes_edu_co/IgDvr8EQ6ZzfQ4SaQc_JiMVhAfy6uqNSymh3TtScNhEFt1I?e=JB0tMB)
 
 ### Key Insights: 
 - Students discard 5–10 items per semester.  
