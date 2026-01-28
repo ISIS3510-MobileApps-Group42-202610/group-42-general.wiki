@@ -253,19 +253,19 @@ Link audio & VIDEO (Into this sharepoint, you will see the corresponding video &
 
 ## Problem 1 – Food Waste (Citizen Interview)
 
-**Interviewer:** Juan Sebastián  
+**Interviewer:** Juan Sebastián Sánchez
 **Interviewee:** High school student (Bogotá citizen)
 
 ### Key Insights
 
 **1. Food waste is perceived as unavoidable due to safety regulations**  
-The interviewee identifies food waste as a frequent and visible issue, especially in institutional environments such as schools. Foods like soups and salads are often discarded because they cannot be safely reused the next day. While this waste is seen as unfortunate, it is also perceived as inevitable due to hygiene and safety protocols that prioritize health over reuse.
+The interviewee identifies food waste as a frequent and visible issue, especially in institutional environments such as schools. Foods like soups and salads are often discarded because they cannot be reused the next day. While this waste is seen as unfortunate, it is also perceived as inevitable due to hygiene and safety protocols that prioritize health over food waste.
 
 **2. Lack of transparency creates uncertainty about food waste management**  
-Although the interviewee is interested in the topic of food waste, he is unaware of the methods used by restaurants or institutions to manage surplus food. This lack of visibility and communication about existing processes generates uncertainty and prevents citizens from understanding or engaging with current waste-reduction efforts.
+Although the interviewee is interested in the topic of food waste, he is unaware of the methods used by restaurants or institutions to manage surplus food. This lack of visibility and communication about existing processes generates uncertainty and prevents citizens from engaging with current waste-reduction efforts.
 
 **3. Trust and food safety are the main barriers to adopting food-rescue solutions**  
-The idea of buying surplus food at a lower price is appealing to the interviewee; however, concerns about hygiene, food handling, and storage conditions strongly influence his willingness to use such a service. Without a clear and transparent process that guarantees food quality, trust becomes the primary obstacle to adoption.
+The idea of buying surplus food at a lower price is appealing to the interviewee. However, concerns about hygiene, food handling, and storage conditions strongly influence his willingness to use such a service. Without a clear and transparent process that guarantees food quality, trust becomes the primary obstacle.
 
 **4. Environmental and social impact motivate interest beyond personal benefit**  
 Beyond economic savings, the interviewee expresses motivation driven by environmental responsibility and social impact. He sees potential value in using rescued food not only for personal consumption but also as a means to help others, suggesting that food-rescue initiatives can appeal to altruistic and sustainability-oriented values.
