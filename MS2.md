@@ -44,23 +44,19 @@ Objective: Validate clothing donation habits and interest in campus exchange pla
 Link audio & VIDEO (Into this sharepoint, you will see the corresponding video & the audio about the interview done by me (Esteban Hernandez), please open it with a Uniandes account :)
 
 
-### Key Insights: 
-- Students discard 5–10 items per semester.  
-- Lack of convenient on-campus donation points.  
-- Interest in app if it includes quality verification and safe exchange zones.
+#### Key Insights:
+1. **Structural Gap in Reuse Infrastructure:** Students dispose of 5–10 wearable items per semester, but the university lacks visible, convenient on-campus channels to redirect this flow from waste to reuse.
+2. **Altruistic Motivation vs. Logistical Friction:** While altruism drives donation intent (helping people in need), it is often defeated by practical barriers: transportation, time investment, and uncertainty about donation points.
+3. **Expectation of Frictionless Digital Experience:** Users explicitly reference **TikTok-like simplicity**—demanding a mobile-first, fast, free, and minimal-text interface. Any complexity would reduce adoption.
+4. **Trust & Safety as Non-Negotiables:** Interest in an app is conditional on built-in trust features: item quality verification, safe exchange zones, and user identity assurance.
+5. **Location Strategy Matters:** The suggestion of **ML building, 5th floor**—a high-traffic social hub—reveals that exchange points must be embedded in daily student routes to maximize participation.
 
-Interview Insights (Esteban H. – Problem 3):
-
-Conscious Donor with Social Motivation: The interviewee donates clothes annually with clear altruistic intent—to assist people in need—demonstrating existing pro-social behavior that can be leveraged.
-
-Strong App Interest for Community Impact: Believes a campus app could significantly raise student awareness about clothing reuse, indicating he sees value in collective behavioral change, not just individual convenience.
-
-User Experience Preferences: Explicitly requests a simple, fast, and free interface (referencing TikTok’s UX), highlighting a demand for minimal cognitive load and quick interactions.
-
-Strategic Location Choice: Proposes ML building, 5th floor—a high-traffic social hub—as the ideal exchange point, showing understanding of campus dynamics and visibility needs.
-
-Moderate, Intentional Consumption: Buys new clothes every 1–2 months based on specific needs, suggesting he is not a compulsive fast-fashion consumer but rather a pragmatic buyer.
-
+#### Interview Insights:
+- **Conscious Donor with Social Motivation:** Donates clothes annually with clear intent to assist people in need, indicating pro-social behavior that can be leveraged for campus initiatives.
+- **App as Awareness Amplifier:** Views a campus app not just as a transactional tool but as a means to **increase collective student awareness** about sustainable consumption.
+- **UX Preference for Simplicity & Speed:** Strongly prefers interfaces that are intuitive, fast, and require minimal reading—aligning with Gen Z digital behavior patterns.
+- **Strategic Location Selection:** Proposes a high-visibility, central campus location (ML 5th floor) for exchanges, demonstrating an understanding of campus social geography.
+- **Moderate, Intentional Consumption:** Purchases new clothes every 1–2 months based on specific needs, suggesting a pragmatic consumption pattern rather than impulsive fast-fashion buying.
 ## Interview Structure - Sebastian M. Problem 4:
 **Interviewer:** Sebastian Martinez
 **Interviewee:** Maria Camila Velez (University Student)
