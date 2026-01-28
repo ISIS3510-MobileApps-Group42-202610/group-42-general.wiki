@@ -243,6 +243,45 @@ Link audio & VIDEO (Into this sharepoint, you will see the corresponding video &
 - **How:** She feels that going outside the university is safer and more reliable, even though it requires additional effort.
 - **Why:** Limited trust in campus emergency response and lack of clear guidance lead students to bypass university support systems during serious medical situations.
 
+
+### Interview – University Marketplace for Academic Materials (Adrian Velasquez)
+
+---
+
+### Situation 1 – Need to buy mandatory materials at the start of the semester
+- **What:** The student receives the syllabus and realizes they must buy several mandatory items (textbooks, lab coat, calculator) within a short time frame.
+- **How:** She feels stressed and pressured by time, worried about high prices and missing the first classes without the required materials.
+- **Why:** Academic requirements are non-negotiable, and there is no clear or centralized way to find affordable secondhand options quickly.
+
+---
+
+### Situation 2 – Attempting to buy secondhand through informal channels
+- **What:** The student tries to buy used materials through WhatsApp or Facebook groups.
+- **How:** She feels frustrated and uncertain due to delayed responses, unclear availability, and unreliable sellers.
+- **Why:** Informal marketplaces lack structure, verification, and commitment, making coordination inefficient and unreliable.
+
+---
+
+### Situation 3 – Trust and safety concerns during exchanges
+- **What:** The student agrees to meet another student to exchange academic materials.
+- **How:** She feels uneasy and cautious, worrying about personal safety, meeting locations, and whether the material will match the description.
+- **Why:** There is no trust framework (profiles, ratings, verified users), forcing students to rely solely on personal judgment.
+
+---
+
+### Situation 4 – Materials left unused after the semester ends
+- **What:** After finishing the course, the student keeps the materials stored at home instead of reselling them.
+- **How:** She feels indifferent and slightly guilty, knowing the items could help another student but not wanting to deal with the hassle.
+- **Why:** The effort required to resell materials through existing channels outweighs the perceived benefit, leading to waste and inefficiency.
+
+
+
+
+
+
+
+
+
 # Journey Maps
 
 
