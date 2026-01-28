@@ -50,16 +50,15 @@ Link audio & VIDEO (Into this sharepoint, you will see the corresponding video &
 - Interest in app if it includes quality verification and safe exchange zones.
 
 
-### Interviewed Insights:
-- Donante regular: Donates clothes at year-end to help people in need.
+### Conscious Donor with Social Motivation: The interviewee donates clothes annually with clear altruistic intent—to assist people in need—demonstrating existing pro-social behavior that can be leveraged.
 
-- High interest in the app: Would use a campus app to increase student awareness.
+Strong App Interest for Community Impact: Believes a campus app could significantly raise student awareness about clothing reuse, indicating he sees value in collective behavioral change, not just individual convenience.
 
-- Features wanted: Facilidad, entendible (no mucho texto), gratuita.
+User Experience Preferences: Explicitly requests a simple, fast, and free interface (referencing TikTok’s UX), highlighting a demand for minimal cognitive load and quick interactions.
 
-- Prefered ubication: ML 5to piso (lugar concurrido).
+Strategic Location Choice: Proposes ML building, 5th floor—a high-traffic social hub—as the ideal exchange point, showing understanding of campus dynamics and visibility needs.
 
-- Shopping frequency: Cada 1-2 meses (consumo moderado).
+Moderate, Intentional Consumption: Buys new clothes every 1–2 months based on specific needs, suggesting he is not a compulsive fast-fashion consumer but rather a pragmatic buyer.
 
 
 ## Interview Structure - Sebastian M. Problem 4:
