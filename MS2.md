@@ -270,6 +270,23 @@ The idea of buying surplus food at a lower price is appealing to the interviewee
 **4. Environmental and social impact motivate interest beyond personal benefit**  
 Beyond economic savings, the interviewee expresses motivation driven by environmental responsibility and social impact. He sees potential value in using rescued food not only for personal consumption but also as a means to help others, suggesting that food-rescue initiatives can appeal to altruistic and sustainability-oriented values.
 
+### Interview Structure – Food Waste (Citizen Interview)
+
+| Question | Purpose |
+|--------|---------|
+| Can you tell me a bit about yourself? Do you study, work, or both? | Understand the interviewee’s context and daily routine |
+| In a normal day, how do you usually get your meals? | Identify everyday food consumption habits |
+| How often do you buy prepared food or eat outside? | Understand frequency of interaction with restaurants and food vendors |
+| Have you ever wondered what happens to leftover food in restaurants, bakeries, or cafés? | Explore awareness of food waste issues |
+| What do you think about food waste? How does it make you feel? | Capture emotional response to food waste |
+| Have you seen situations where food is wasted? Can you describe one? | Identify concrete observations of food waste |
+| Why do you think so much food is wasted in the city? | Understand perceived causes of food waste |
+| What do you think about an app that allows people to buy leftover food at a lower price? | Validate interest in a food-rescue digital solution |
+| Would you personally use such an app? Why or why not? | Measure potential adoption and motivation |
+| What concerns would you have about using this app? | Identify trust, hygiene, and safety barriers |
+| What would you need to see in the app to feel confident and safe? | Define trust-building and transparency requirements |
+| What type of food would you be most interested in rescuing? | Identify preferred food categories for the solution |
+| Is there anything else you would like to add about this topic? | Allow additional insights or unmet concerns |
 
 
 
