@@ -49,17 +49,17 @@ Link audio & VIDEO (Into this sharepoint, you will see the corresponding video &
 - Lack of convenient on-campus donation points.  
 - Interest in app if it includes quality verification and safe exchange zones.
 
+Interview Insights (Esteban H. – Problem 3):
 
-##1. Conscious Donor with Social Motivation: The interviewee donates clothes annually with clear altruistic intent—to assist people in need—demonstrating existing pro-social behavior that can be leveraged.
+Conscious Donor with Social Motivation: The interviewee donates clothes annually with clear altruistic intent—to assist people in need—demonstrating existing pro-social behavior that can be leveraged.
 
-##2. Strong App Interest for Community Impact: Believes a campus app could significantly raise student awareness about clothing reuse, indicating he sees value in collective behavioral change, not just individual convenience.
+Strong App Interest for Community Impact: Believes a campus app could significantly raise student awareness about clothing reuse, indicating he sees value in collective behavioral change, not just individual convenience.
 
-##3. User Experience Preferences: Explicitly requests a simple, fast, and free interface (referencing TikTok’s UX), highlighting a demand for minimal cognitive load and quick interactions.
+User Experience Preferences: Explicitly requests a simple, fast, and free interface (referencing TikTok’s UX), highlighting a demand for minimal cognitive load and quick interactions.
 
-##4. Strategic Location Choice: Proposes ML building, 5th floor—a high-traffic social hub—as the ideal exchange point, showing understanding of campus dynamics and visibility needs.
+Strategic Location Choice: Proposes ML building, 5th floor—a high-traffic social hub—as the ideal exchange point, showing understanding of campus dynamics and visibility needs.
 
-##5. Moderate, Intentional Consumption: Buys new clothes every 1–2 months based on specific needs, suggesting he is not a compulsive fast-fashion consumer but rather a pragmatic buyer.
-
+Moderate, Intentional Consumption: Buys new clothes every 1–2 months based on specific needs, suggesting he is not a compulsive fast-fashion consumer but rather a pragmatic buyer.
 
 ## Interview Structure - Sebastian M. Problem 4:
 **Interviewer:** Sebastian Martinez
