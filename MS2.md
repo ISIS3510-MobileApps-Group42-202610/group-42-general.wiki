@@ -297,7 +297,7 @@ Beyond economic savings, the interviewee expresses motivation driven by environm
 
 ## Journey Map – Student Brigade (Emergency Situations)
 
-Based on the interviews conducted with Uniandes students and the analysis of real emergency experiences on campus, we created an **AS-IS Journey Map** to understand the complete process a student goes through during a medical emergency.
+Based on the interviews conducted with Uniandes students and the analysis of real emergency experiences on campus, we created an AS-IS Journey Map to understand the complete process a student goes through during a medical emergency.
 
 The journey map captures:
 - The step-by-step process followed by the student
