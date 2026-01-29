@@ -295,6 +295,20 @@ Beyond economic savings, the interviewee expresses motivation driven by environm
 
 # Journey Maps
 
+## Journey Map – Student Brigade (Emergency Situations)
+
+Based on the interviews conducted with Uniandes students and the analysis of real emergency experiences on campus, we created an **AS-IS Journey Map** to understand the complete process a student goes through during a medical emergency.
+
+The journey map captures:
+- The step-by-step process followed by the student
+- Interactions with the physical and social environment
+- Emotional changes throughout the emergency
+- Key pain points related to communication, uncertainty, and trust
+
+This visualization helped us identify critical moments where lack of information and feedback significantly increases anxiety, even more than the medical emergency itself.
+
+👉 **Journey Map (visual):**  
+[Link to Student Brigade Journey Map](https://miro.com/welcomeonboard/STlZM3BLL2JZb1FKYmlDWVppelkzdHNpTGFISFF4ckZyczdMdTdjSk0razRJejNYcjBteDZVOGROcVRPUlRXQU1aVDZsYlVyMjZVcEtOdUxjTUZpc21jODZVNisvZ0JadFd1UWp3UFdaQVZUWi83Ui9ReVFsUEk1a3Y4L3k1OEpBd044SHFHaVlWYWk0d3NxeHNmeG9BPT0hdjE=?share_link_id=416350311744)
 
 # Brainstorming
 
