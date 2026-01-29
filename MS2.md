@@ -22,6 +22,44 @@ When an emergency happens on campus, students often feel unsure and stressed bec
 
 # Interviews Structures:
 
+## Interview Structure – Laura, Problem 1 (Food Waste on Campus):
+Interviewer: Laura Guiza  
+Interviewee: Laura Noguera (University Student – Design, last semester)  
+Date: January 2026  
+Objective: Understand student behaviors, perceptions, and barriers related to food waste on campus, and validate interest in surplus food redistribution solutions.
+
+| Question | Purpose |
+|----------|---------|
+| 1. Can you tell me a bit about yourself and your daily routine on campus? | Understand the interviewee’s context and presence on campus |
+| 2. Where do you usually get your meals while you’re on campus? | Identify interaction with campus food services |
+| 3. Have you ever noticed food being thrown away on campus? | Identify awareness of food waste situations |
+| 4. Can you describe a specific situation where food was wasted? | Capture a concrete food waste scenario |
+| 5. How did that situation make you feel? | Understand emotional response to food waste |
+| 6. From your perspective, what usually causes food waste on campus? | Identify perceived structural causes of food waste |
+| 7. Have you ever thrown away food yourself or left food unfinished on campus? | Identify personal contribution to food waste |
+| 8. What usually prevents food from being reused, shared, or donated on campus? | Identify barriers to food redistribution |
+| 9. Do you think students are aware of what happens to leftover food from campus restaurants? | Evaluate awareness and transparency |
+| 10. Would you use an app to buy or receive surplus food at a lower price? | Validate interest in a digital food-rescue solution |
+| 11. What concerns would you have about consuming surplus food? | Identify trust, hygiene, and safety concerns |
+| 12. What would you need to feel safe and confident using such a service? | Define trust-building requirements |
+| 13. Do you think the university should play a role in reducing food waste? How? | Explore institutional responsibility |
+
+#### Key Insights:
+1. **Student-Level Food Waste Is Common and Underestimated:** Students frequently discard food they dislike without considering reuse or sharing alternatives.
+2. **Overproduction Drives Structural Waste:** Campus restaurants often prepare more food than needed due to inaccurate demand estimation.
+3. **Low Awareness of Waste Consequences:** Students are largely unaware of what happens to leftover food or its environmental and social impact.
+4. **High Willingness to Adopt Food-Rescue Solutions:** Students show strong interest in surplus food systems if food quality and safety are guaranteed.
+5. **Trust Depends on Physical and Visual Cues:** Packaging, appearance, smell, and freshness are decisive factors in food acceptance.
+6. **Expectation of Institutional Leadership:** Students believe the university should actively communicate, educate, and organize food waste reduction initiatives.
+
+#### Interview Insights:
+- **Observed Peer Behavior:** Witnessed classmates throwing away uneaten food instead of sharing it.
+- **Emotional Reaction:** Felt discomfort and frustration when seeing food wasted unnecessarily.
+- **Structural Awareness:** Identified overproduction as a major contributor to food waste on campus.
+- **Personal Consumption Habits:** Occasionally leaves leftovers but avoids fully discarding meals.
+- **Transparency Gap:** Believes students are not informed about what happens to surplus food.
+- **Solution Acceptance:** Would use a surplus-food app if food safety and condition are clearly guaranteed.
+- **University Responsibility:** Expects the university to lead awareness campaigns and food waste reduction efforts.
 
 ## Interview Structure -Esteban H Problem 3:
 Interviewer: Esteban Hernández  
