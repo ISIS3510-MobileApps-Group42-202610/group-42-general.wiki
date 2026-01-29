@@ -293,6 +293,28 @@ Link audio & VIDEO (Into this sharepoint, you will see the corresponding video &
 - **How:** She feels indifferent and slightly guilty, knowing the items could help another student but not wanting to deal with the hassle.
 - **Why:** The effort required to resell materials through existing channels outweighs the perceived benefit, leading to waste and inefficiency.
 
+## Interview – Food Waste on Campus (Laura Guiza)
+
+### Situation 1 – Students discard food they do not like
+- **What:** A student buys food on campus, does not like it, and ends up throwing it away instead of sharing it with someone else.
+- **How:** The student discards the food quickly and without much reflection, treating the waste as something normal.
+- **Why:** Food waste at an individual level is normalized, and students do not consider small actions like sharing food as meaningful or impactful.
+
+### Situation 2 – Overproduction leads to food waste in campus restaurants
+- **What:** Campus restaurants prepare more food than students end up consuming and discard the surplus at the end of the day.
+- **How:** Restaurants throw away leftover food as part of their daily routine once service hours end.
+- **Why:** Poor demand estimation and food safety regulations prevent restaurants from reusing or redistributing surplus food.
+
+### Situation 3 – Lack of awareness about what happens to leftover food
+- **What:** Students are unaware of what happens to leftover food from campus restaurants.
+- **How:** They ignore the issue and do not reflect on the environmental or social consequences of food waste.
+- **Why:** There is little transparency and communication from the university regarding food waste management processes.
+
+### Situation 4 – Willingness to use surplus food solutions if safety is guaranteed
+- **What:** A student considers using an app to buy or receive surplus food from campus restaurants.
+- **How:** The student evaluates the food based on visual cues such as packaging, smell, and overall condition.
+- **Why:** Trust in food safety and hygiene is essential for students to feel comfortable consuming rescued food.
+
 
 ## Problem 1 – Food Waste (Citizen Interview)
 
