@@ -307,8 +307,11 @@ The journey map captures:
 
 This visualization helped us identify critical moments where lack of information and feedback significantly increases anxiety, even more than the medical emergency itself.
 
-👉 **Journey Map (visual):**  
+ **Journey Map:**  
 [Link to Student Brigade Journey Map](https://miro.com/welcomeonboard/STlZM3BLL2JZb1FKYmlDWVppelkzdHNpTGFISFF4ckZyczdMdTdjSk0razRJejNYcjBteDZVOGROcVRPUlRXQU1aVDZsYlVyMjZVcEtOdUxjTUZpc21jODZVNisvZ0JadFd1UWp3UFdaQVZUWi83Ui9ReVFsUEk1a3Y4L3k1OEpBd044SHFHaVlWYWk0d3NxeHNmeG9BPT0hdjE=?share_link_id=416350311744)
+
+## Problem 2 – 
+
 
 # Brainstorming
 
