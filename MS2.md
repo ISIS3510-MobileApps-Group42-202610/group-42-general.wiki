@@ -293,7 +293,7 @@ Link audio & VIDEO (Into this sharepoint, you will see the corresponding video &
 - **How:** She feels indifferent and slightly guilty, knowing the items could help another student but not wanting to deal with the hassle.
 - **Why:** The effort required to resell materials through existing channels outweighs the perceived benefit, leading to waste and inefficiency.
 
-## Interview – Food Waste on Campus (Laura Guiza)
+## Interview – Food Waste on Campus (Laura)
 
 ### Situation 1 – Students discard food they do not like
 - **What:** A student buys food on campus, does not like it, and ends up throwing it away instead of sharing it with someone else.
