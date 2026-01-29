@@ -27,9 +27,11 @@ Interviewer: Laura Guiza
 Interviewee: Laura Noguera (University Student – Design, last semester)  
 Date: January 2026  
 Objective: Understand student behaviors, perceptions, and barriers related to food waste on campus, and validate interest in surplus food redistribution solutions.
-####Audio: 
+#### Audio: 
+
 [Complete interview](https://uniandes-my.sharepoint.com/:v:/r/personal/ls_contreras_uniandes_edu_co/Documents/Septimo%20Semestre/M%C3%B3vil/Evidencias%20entrevistas/interview%20food%20waste%20Lau%20Nog.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=eU4Yrf)
-[High Lights of interview]([Complete interview](https://uniandes-my.sharepoint.com/:v:/r/personal/ls_contreras_uniandes_edu_co/Documents/Septimo%20Semestre/M%C3%B3vil/Evidencias%20entrevistas/interview%20food%20waste%20Lau%20Nog.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=eU4Yrf))
+[High Lights of interview](https://uniandes-my.sharepoint.com/:u:/r/personal/ls_contreras_uniandes_edu_co/Documents/Septimo%20Semestre/M%C3%B3vil/Evidencias%20entrevistas/resumen%20interview%20lau.wav?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=DwqQKD)
+--
 | Question | Purpose |
 |----------|---------|
 | 1. Can you tell me a bit about yourself and your daily routine on campus? | Understand the interviewee’s context and presence on campus |
