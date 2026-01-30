@@ -239,7 +239,7 @@ Link audio & VIDEO (Into this sharepoint, you will see the corresponding video &
 - **Preparedness:** Her calm response was influenced by personal and family experience with emergencies.
 - **Technology Perception:** A digital tool could help, but only if students are aware it exists and trust it.
 
-## Problem 1 – Food Waste (Citizen Interview)
+## Interview Structure – Food Waste (Citizen Interview), Problem 1
 
 **Interviewer:** Juan Sebastián Sánchez
 **Interviewee:** High school student (Bogotá citizen)
@@ -257,8 +257,6 @@ The idea of buying surplus food at a lower price is appealing to the interviewee
 
 **4. Environmental and social impact motivate interest beyond personal benefit**  
 Beyond economic savings, the interviewee expresses motivation driven by environmental responsibility and social impact. He sees potential value in using rescued food not only for personal consumption but also as a means to help others, suggesting that food-rescue initiatives can appeal to altruistic and sustainability-oriented values.
-
-### Interview Structure – Food Waste (Citizen Interview)
 
 | Question | Purpose |
 |--------|---------|
