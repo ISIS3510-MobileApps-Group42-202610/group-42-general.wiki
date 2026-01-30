@@ -22,12 +22,12 @@ When an emergency happens on campus, students often feel unsure and stressed bec
 
 # Interviews Structures:
 
-## Interview Structure – Laura, Problem 1 (Food Waste on Campus):
+## Interview Structure – Laura, Problem 1 (Food Waste on Campus)
 Interviewer: Laura Guiza  
 Interviewee: Laura Noguera (University Student – Design, last semester)  
 Date: January 2026  
 Objective: Understand student behaviors, perceptions, and barriers related to food waste on campus, and validate interest in surplus food redistribution solutions.
-#### Audio: 
+#### Audio
 
 [Complete interview](https://uniandes-my.sharepoint.com/:v:/r/personal/ls_contreras_uniandes_edu_co/Documents/Septimo%20Semestre/M%C3%B3vil/Evidencias%20entrevistas/interview%20food%20waste%20Lau%20Nog.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=eU4Yrf)
 
@@ -49,7 +49,7 @@ Objective: Understand student behaviors, perceptions, and barriers related to fo
 | 12. What would you need to feel safe and confident using such a service? | Define trust-building requirements |
 | 13. Do you think the university should play a role in reducing food waste? How? | Explore institutional responsibility |
 
-#### Key Insights:
+#### Key Insights
 1. **Student-Level Food Waste Is Common and Underestimated:** Students frequently discard food they dislike without considering reuse or sharing alternatives.
 2. **Overproduction Drives Structural Waste:** Campus restaurants often prepare more food than needed due to inaccurate demand estimation.
 3. **Low Awareness of Waste Consequences:** Students are largely unaware of what happens to leftover food or its environmental and social impact.
@@ -57,7 +57,7 @@ Objective: Understand student behaviors, perceptions, and barriers related to fo
 5. **Trust Depends on Physical and Visual Cues:** Packaging, appearance, smell, and freshness are decisive factors in food acceptance.
 6. **Expectation of Institutional Leadership:** Students believe the university should actively communicate, educate, and organize food waste reduction initiatives.
 
-#### Interview Insights:
+#### Interview Insights
 - **Observed Peer Behavior:** Witnessed classmates throwing away uneaten food instead of sharing it.
 - **Emotional Reaction:** Felt discomfort and frustration when seeing food wasted unnecessarily.
 - **Structural Awareness:** Identified overproduction as a major contributor to food waste on campus.
@@ -66,7 +66,7 @@ Objective: Understand student behaviors, perceptions, and barriers related to fo
 - **Solution Acceptance:** Would use a surplus-food app if food safety and condition are clearly guaranteed.
 - **University Responsibility:** Expects the university to lead awareness campaigns and food waste reduction efforts.
 
-## Interview Structure -Esteban H Problem 3:
+## Interview Structure -Esteban H Problem 3
 Interviewer: Esteban Hernández  
 Interviewee: David Zapata (University Student)  
 Date: January 30, 2026  
@@ -82,25 +82,25 @@ Objective: Validate clothing donation habits and interest in campus exchange pla
 | 6. How often do you buy new clothes? | Understand consumption patterns |
 
 
-[Audio: ](https://uniandes-my.sharepoint.com/:v:/r/personal/ls_contreras_uniandes_edu_co/Documents/Septimo%20Semestre/M%C3%B3vil/Evidencias%20entrevistas/Video%20entrevista%20esteban.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=ng0EwO)
+[Audio ](https://uniandes-my.sharepoint.com/:v:/r/personal/ls_contreras_uniandes_edu_co/Documents/Septimo%20Semestre/M%C3%B3vil/Evidencias%20entrevistas/Video%20entrevista%20esteban.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=ng0EwO)
 
 Link audio & VIDEO (Into this sharepoint, you will see the corresponding video & the audio about the interview done by me (Esteban Hernandez), please open it with a Uniandes account :)
 
 
-#### Key Insights:
+#### Key Insights
 1. **Structural Gap in Reuse Infrastructure:** Students dispose of 5–10 wearable items per semester, but the university lacks visible, convenient on-campus channels to redirect this flow from waste to reuse.
 2. **Altruistic Motivation vs. Logistical Friction:** While altruism drives donation intent (helping people in need), it is often defeated by practical barriers: transportation, time investment, and uncertainty about donation points.
 3. **Expectation of Frictionless Digital Experience:** Users explicitly reference **TikTok-like simplicity**—demanding a mobile-first, fast, free, and minimal-text interface. Any complexity would reduce adoption.
 4. **Trust & Safety as Non-Negotiables:** Interest in an app is conditional on built-in trust features: item quality verification, safe exchange zones, and user identity assurance.
 5. **Location Strategy Matters:** The suggestion of **ML building, 5th floor**—a high-traffic social hub—reveals that exchange points must be embedded in daily student routes to maximize participation.
 
-#### Interview Insights:
+#### Interview Insights
 - **Conscious Donor with Social Motivation:** Donates clothes annually with clear intent to assist people in need, indicating pro-social behavior that can be leveraged for campus initiatives.
 - **App as Awareness Amplifier:** Views a campus app not just as a transactional tool but as a means to **increase collective student awareness** about sustainable consumption.
 - **UX Preference for Simplicity & Speed:** Strongly prefers interfaces that are intuitive, fast, and require minimal reading—aligning with Gen Z digital behavior patterns.
 - **Strategic Location Selection:** Proposes a high-visibility, central campus location (ML 5th floor) for exchanges, demonstrating an understanding of campus social geography.
 - **Moderate, Intentional Consumption:** Purchases new clothes every 1–2 months based on specific needs, suggesting a pragmatic consumption pattern rather than impulsive fast-fashion buying.
-## Interview Structure - Sebastian M. Problem 4:
+## Interview Structure - Sebastian M. Problem 4
 **Interviewer:** Sebastian Martinez
 **Interviewee:** Maria Camila Velez (University Student)
 **Date:** January 26, 2026
@@ -119,19 +119,19 @@ Link audio & VIDEO (Into this sharepoint, you will see the corresponding video &
 
 ---
 
-### Audio & Video: 
+### Audio
 [Link to SharePoint Folder](https://uniandes-my.sharepoint.com/:u:/g/personal/s_martineza23_uniandes_edu_co/IQB4-MjwDrpwRZoPlP5oOKxyAQKNSlgevFrAgRa3zu5mbRY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=nnlveS)  
 
 ---
 
-### Key Insights: 
+### Key Insights
 * **Real-time Communication Gap**: The biggest issue that we see is the lack of information and communication in real-time; students don't know if their report was received or how long help will take.
 * **Ineffectiveness of Current Protocols**: Official protocols and phone numbers are not memorable during a crisis and difficult to search.
 * **Anxiety and Uncertainty**: The wait for help feels much longer due to the lack of feedback, creating the sense of being alone during an emergency.
 
 ---
 
-### Interview Insights:
+### Interview Insights
 * **Personal Experience:** Witnessed a student collapse near the library. The description of the scene caused unease and confusion for everyone present.
 * **Reporting Behavior:** Didn't know the specific emergency phone number, so asked security for help as it was the quickest way.
 * **Perception of Response:** Felt the response was very slow and was uncertain whether rescuers were actually on their way.
@@ -168,13 +168,13 @@ Link audio & VIDEO (Into this sharepoint, you will see the corresponding video &
 
 ---
 
-### Audio:
+### Audio
 
 [Link to the audio](https://uniandes-my.sharepoint.com/:f:/g/personal/ls_contreras_uniandes_edu_co/IgDmWQETIlwhQ73Y1Xf_1t6MAVKiNkHTnh3TPxrLm8ycFwc?e=d7sCJq)
 
 ---
 
-### Key Insights:
+### Key Insights
 - Students regularly purchase **mandatory materials** used for only one semester.
 - Existing resale channels (WhatsApp/Facebook) are **disorganized and unreliable**.
 - High **trust deficit** when dealing with unknown peers.
@@ -183,7 +183,7 @@ Link audio & VIDEO (Into this sharepoint, you will see the corresponding video &
 
 ---
 
-### Interviewed Insights:
+### Interviewed Insights
 
 - **Secondhand buyer:** Tries to buy used materials but often fails due to poor coordination.
 - **Process frustration:** Communication delays and cancellations are common.
@@ -238,6 +238,43 @@ Link audio & VIDEO (Into this sharepoint, you will see the corresponding video &
 - **Protocol Awareness:** She was not aware of how to contact the student brigade.
 - **Preparedness:** Her calm response was influenced by personal and family experience with emergencies.
 - **Technology Perception:** A digital tool could help, but only if students are aware it exists and trust it.
+
+## Problem 1 – Food Waste (Citizen Interview)
+
+**Interviewer:** Juan Sebastián Sánchez
+**Interviewee:** High school student (Bogotá citizen)
+
+### Key Insights
+
+**1. Food waste is perceived as unavoidable due to safety regulations**  
+The interviewee identifies food waste as a frequent and visible issue, especially in institutional environments such as schools. Foods like soups and salads are often discarded because they cannot be reused the next day. While this waste is seen as unfortunate, it is also perceived as inevitable due to hygiene and safety protocols that prioritize health over food waste.
+
+**2. Lack of transparency creates uncertainty about food waste management**  
+Although the interviewee is interested in the topic of food waste, he is unaware of the methods used by restaurants or institutions to manage surplus food. This lack of visibility and communication about existing processes generates uncertainty and prevents citizens from engaging with current waste-reduction efforts.
+
+**3. Trust and food safety are the main barriers to adopting food-rescue solutions**  
+The idea of buying surplus food at a lower price is appealing to the interviewee. However, concerns about hygiene, food handling, and storage conditions strongly influence his willingness to use such a service. Without a clear and transparent process that guarantees food quality, trust becomes the primary obstacle.
+
+**4. Environmental and social impact motivate interest beyond personal benefit**  
+Beyond economic savings, the interviewee expresses motivation driven by environmental responsibility and social impact. He sees potential value in using rescued food not only for personal consumption but also as a means to help others, suggesting that food-rescue initiatives can appeal to altruistic and sustainability-oriented values.
+
+### Interview Structure – Food Waste (Citizen Interview)
+
+| Question | Purpose |
+|--------|---------|
+| Can you tell me a bit about yourself? Do you study, work, or both? | Understand the interviewee’s context and daily routine |
+| In a normal day, how do you usually get your meals? | Identify everyday food consumption habits |
+| How often do you buy prepared food or eat outside? | Understand frequency of interaction with restaurants and food vendors |
+| Have you ever wondered what happens to leftover food in restaurants, bakeries, or cafés? | Explore awareness of food waste issues |
+| What do you think about food waste? How does it make you feel? | Capture emotional response to food waste |
+| Have you seen situations where food is wasted? Can you describe one? | Identify concrete observations of food waste |
+| Why do you think so much food is wasted in the city? | Understand perceived causes of food waste |
+| What do you think about an app that allows people to buy leftover food at a lower price? | Validate interest in a food-rescue digital solution |
+| Would you personally use such an app? Why or why not? | Measure potential adoption and motivation |
+| What concerns would you have about using this app? | Identify trust, hygiene, and safety barriers |
+| What would you need to see in the app to feel confident and safe? | Define trust-building and transparency requirements |
+| What type of food would you be most interested in rescuing? | Identify preferred food categories for the solution |
+| Is there anything else you would like to add about this topic? | Allow additional insights or unmet concerns |
 
 
 
@@ -316,65 +353,50 @@ Link audio & VIDEO (Into this sharepoint, you will see the corresponding video &
 - **Why:** Trust in food safety and hygiene is essential for students to feel comfortable consuming rescued food.
 
 
-### Interview – Used Clothes and Reuse (Esteban Hernández)
+## Interview – Used Clothes and Reuse (Esteban Hernández)
 
-**Situation 1 – Annual Donation with Social Purpose**
+### Situation 1 – Annual Donation with Social Purpose
 - **What:** The student donates clothes once a year, selecting items in good condition to help people in need.
 - **How:** He plans ahead, carefully choosing which clothes to donate, feeling purposeful and socially responsible.
 - **Why:** He is motivated by altruism and believes his actions can directly assist those with fewer resources, creating a sense of meaningful contribution.
 
-**Situation 2 – Digital Solution Expectation (TikTok Experience)**
+### Situation 2 – Digital Solution Expectation (TikTok Experience)
 - **What:** The student describes his ideal app interface as simple, fast, and minimal-text.
 - **How:** He expresses frustration with complex apps, preferring quick interactions that don't require reading or waiting.
 - **Why:** As a digital native, he expects immediate gratification and low cognitive effort; any friction would reduce his willingness to adopt the solution.
 
-- **Situation 3 – Strategic Location Selection for Exchanges**
+### Situation 3 – Strategic Location Selection for Exchanges
 - **What:** David suggests ML building, 5th floor as the preferred exchange point for clothing swaps.
 - **How:** He identifies this location based on its high traffic and central position within campus social dynamics.
 - **Why:** Visibility and convenience are critical for participation; hidden or distant locations would discourage use.
 
-**Situation 4 – Pragmatic Clothing Consumption Pattern**
+### Situation 4 – Pragmatic Clothing Consumption Pattern
 - **What:** The student buys new clothes every 1–2 months, only when he has a specific need or finds something.
 - **How:** He shops intentionally, not impulsively, evaluating each purchase based on necessity and personal taste.
 - **Why:** He avoids fast-fashion overconsumption, suggesting a mindset open to sustainable alternatives like clothing swaps.
 
+## Interview – Student Brigade (Sebastian Martinez)
 
-## Problem 1 – Food Waste (Citizen Interview)
+### Situation 1 – An emergency appears and the student feels unprepared
+- **What:** The student witnesses a medical emergency when another student faints in the library.
+- **How:** She feels anxious, nervous and overwhelmed, unsure of how to react properly in that moment.
+- **Why:** Eventhought she knows the university emergency protocols, she does not remember them clearly in that moment of tension, which makes her feel unprepared in the situation happening at the moment.
 
-**Interviewer:** Juan Sebastián Sánchez
-**Interviewee:** High school student (Bogotá citizen)
+### Situation 2 – Difficulty reporting the emergency
+- **What:** During the emergency, the student tries to report the incident but does not remember the phone number or procedure to report the emergency.
+- **How:** She feels stressed and frustrated, getting near to the security staff as the fastest available option (not as the better).
+- **Why:** Emergency communication channels are not memorable, especially in high-pressure situations where quick action is required.
 
-### Key Insights
+### Situation 3 – Waiting without confirmation or status of emergency increases anxiety
+- **What:** After reporting the emergency, the student waits without knowing if help is coming or how much will it take to get into place.
+- **How:** Time feels slower and anxiety increases as there is no feedback or status update.
+- **Why:** The lack of real-time communication creates stress and makes students feel alone and unsupported during emergency cases.
 
-**1. Food waste is perceived as unavoidable due to safety regulations**  
-The interviewee identifies food waste as a frequent and visible issue, especially in institutional environments such as schools. Foods like soups and salads are often discarded because they cannot be reused the next day. While this waste is seen as unfortunate, it is also perceived as inevitable due to hygiene and safety protocols that prioritize health over food waste.
+### Situation 4 – Trust shifts away from university response
+- **What:** The student questions if relying on the university’s emergency response is the best option.
+- **How:** She feels doubtful and insecure about the effectiveness and speed of the response given by the university in these situations.
+- **Why:** Even though she believes the university cares about the students, poor communication during emergencies reduces trust and pushes students to seek another alternatives without relying on the university response.
 
-**2. Lack of transparency creates uncertainty about food waste management**  
-Although the interviewee is interested in the topic of food waste, he is unaware of the methods used by restaurants or institutions to manage surplus food. This lack of visibility and communication about existing processes generates uncertainty and prevents citizens from engaging with current waste-reduction efforts.
-
-**3. Trust and food safety are the main barriers to adopting food-rescue solutions**  
-The idea of buying surplus food at a lower price is appealing to the interviewee. However, concerns about hygiene, food handling, and storage conditions strongly influence his willingness to use such a service. Without a clear and transparent process that guarantees food quality, trust becomes the primary obstacle.
-
-**4. Environmental and social impact motivate interest beyond personal benefit**  
-Beyond economic savings, the interviewee expresses motivation driven by environmental responsibility and social impact. He sees potential value in using rescued food not only for personal consumption but also as a means to help others, suggesting that food-rescue initiatives can appeal to altruistic and sustainability-oriented values.
-
-### Interview Structure – Food Waste (Citizen Interview)
-
-| Question | Purpose |
-|--------|---------|
-| Can you tell me a bit about yourself? Do you study, work, or both? | Understand the interviewee’s context and daily routine |
-| In a normal day, how do you usually get your meals? | Identify everyday food consumption habits |
-| How often do you buy prepared food or eat outside? | Understand frequency of interaction with restaurants and food vendors |
-| Have you ever wondered what happens to leftover food in restaurants, bakeries, or cafés? | Explore awareness of food waste issues |
-| What do you think about food waste? How does it make you feel? | Capture emotional response to food waste |
-| Have you seen situations where food is wasted? Can you describe one? | Identify concrete observations of food waste |
-| Why do you think so much food is wasted in the city? | Understand perceived causes of food waste |
-| What do you think about an app that allows people to buy leftover food at a lower price? | Validate interest in a food-rescue digital solution |
-| Would you personally use such an app? Why or why not? | Measure potential adoption and motivation |
-| What concerns would you have about using this app? | Identify trust, hygiene, and safety barriers |
-| What would you need to see in the app to feel confident and safe? | Define trust-building and transparency requirements |
-| What type of food would you be most interested in rescuing? | Identify preferred food categories for the solution |
-| Is there anything else you would like to add about this topic? | Allow additional insights or unmet concerns |
 
 
 
