@@ -319,24 +319,24 @@ Link audio & VIDEO (Into this sharepoint, you will see the corresponding video &
 ### Interview – Used Clothes and Reuse (Esteban Hernández)
 
 **Situation 1 – Annual Donation with Social Purpose**
-**What:** The student donates clothes once a year, selecting items in good condition to help people in need.
-**How:** He plans ahead, carefully choosing which clothes to donate, feeling purposeful and socially responsible.
-**Why:** He is motivated by altruism and believes his actions can directly assist those with fewer resources, creating a sense of meaningful contribution.
+- **What:** The student donates clothes once a year, selecting items in good condition to help people in need.
+- **How:** He plans ahead, carefully choosing which clothes to donate, feeling purposeful and socially responsible.
+- **Why:** He is motivated by altruism and believes his actions can directly assist those with fewer resources, creating a sense of meaningful contribution.
 
 **Situation 2 – Digital Solution Expectation (TikTok Experience)**
-**What:** The student describes his ideal app interface as simple, fast, and minimal-text.
-**How:** He expresses frustration with complex apps, preferring quick interactions that don't require reading or waiting.
-**Why:** As a digital native, he expects immediate gratification and low cognitive effort; any friction would reduce his willingness to adopt the solution.
+- **What:** The student describes his ideal app interface as simple, fast, and minimal-text.
+- **How:** He expresses frustration with complex apps, preferring quick interactions that don't require reading or waiting.
+- **Why:** As a digital native, he expects immediate gratification and low cognitive effort; any friction would reduce his willingness to adopt the solution.
 
-**Situation 3 – Strategic Location Selection for Exchanges**
-**What:** David suggests ML building, 5th floor as the preferred exchange point for clothing swaps.
-**How:** He identifies this location based on its high traffic and central position within campus social dynamics.
-**Why:** Visibility and convenience are critical for participation; hidden or distant locations would discourage use.
+- **Situation 3 – Strategic Location Selection for Exchanges**
+- **What:** David suggests ML building, 5th floor as the preferred exchange point for clothing swaps.
+- **How:** He identifies this location based on its high traffic and central position within campus social dynamics.
+- **Why:** Visibility and convenience are critical for participation; hidden or distant locations would discourage use.
 
 **Situation 4 – Pragmatic Clothing Consumption Pattern**
-**What:** The student buys new clothes every 1–2 months, only when he has a specific need or finds something.
-**How:** He shops intentionally, not impulsively, evaluating each purchase based on necessity and personal taste.
-**Why:** He avoids fast-fashion overconsumption, suggesting a mindset open to sustainable alternatives like clothing swaps.
+- **What:** The student buys new clothes every 1–2 months, only when he has a specific need or finds something.
+- **How:** He shops intentionally, not impulsively, evaluating each purchase based on necessity and personal taste.
+- **Why:** He avoids fast-fashion overconsumption, suggesting a mindset open to sustainable alternatives like clothing swaps.
 
 
 ## Problem 1 – Food Waste (Citizen Interview)
