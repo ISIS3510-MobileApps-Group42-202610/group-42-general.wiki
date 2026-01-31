@@ -398,10 +398,15 @@ This visualization helped us identify critical moments where lack of information
  **Journey Map:**  
 [Link to Student Brigade Journey Map](https://miro.com/welcomeonboard/STlZM3BLL2JZb1FKYmlDWVppelkzdHNpTGFISFF4ckZyczdMdTdjSk0razRJejNYcjBteDZVOGROcVRPUlRXQU1aVDZsYlVyMjZVcEtOdUxjTUZpc21jODZVNisvZ0JadFd1UWp3UFdaQVZUWi83Ui9ReVFsUEk1a3Y4L3k1OEpBd044SHFHaVlWYWk0d3NxeHNmeG9BPT0hdjE=?share_link_id=416350311744)
 
-## Problem 2 – 
-
-
 # Brainstorming
+
+<img width="1121" height="836" alt="brainstorm-1" src="https://github.com/user-attachments/assets/988898f4-4a54-4f5c-b7bb-431e08ff508e" />
+
+<img width="1115" height="754" alt="brainstorm-2" src="https://github.com/user-attachments/assets/c4318406-df5c-49df-b9ee-8c7d518399f6" />
+
+<img width="1115" height="856" alt="brainstorm-3" src="https://github.com/user-attachments/assets/dea04629-a746-4be3-8bcd-ea80a1a328b2" />
+
+<img width="1275" height="905" alt="brainstorm-4" src="https://github.com/user-attachments/assets/ddd6565e-c73e-43bc-b40a-d20a18682d20" />
 
 
 # Prototype video
