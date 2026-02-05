@@ -109,7 +109,199 @@ We used a **Weighted Decision Matrix** to objectively select the problem:
 
 ---
 
+Individual Contribution: Esteban Hernández
+My Interview Analysis & Empathy Map
 
+Interview Conducted: David Zapata (University Student)
+Problem Area: Used Clothes and Reuse within University Community
+Date: January 30, 2026
+Audio/Video Evidence: SharePoint Link - David Zapata Interview
+
+Key Insights from My Interview
+
+Annual Donation with Social Purpose: Donates once a year specifically to help people in need.
+
+Digital Solution Expectations: Prefers a TikTok-like, simple, fast, free interface with minimal text.
+
+Strategic Location Preference: Suggests ML Building 5th floor as exchange point due to visibility and traffic.
+
+Pragmatic Consumption: Buys clothes every 1–2 months with intentionality, not impulsively.
+
+App as Awareness Tool: Sees a campus app as a mechanism to boost student awareness, not only for transactions.
+
+Empathy Map: “The Conscious Donor”
+Based on David Zapata Interview
+WHO IS THE USER?
+
+David, 21-year-old Social Sciences student who donates clothes annually to help people in need and believes in direct social impact through simple actions.
+
+THINKS & FEELS
+Thinks
+
+“My old clothes could really help someone who needs them more than I do.”
+
+“The donation process should be simpler and more visible on campus.”
+
+Feels
+
+Purposeful when donating.
+
+Frustrated by complicated processes.
+
+Socially responsible and eager to create tangible impact.
+
+SEES
+
+Clothes accumulating in his closet each semester.
+
+Lack of clear donation points on campus.
+
+Peers discarding wearable items.
+
+Highly successful, simple digital platforms (e.g., TikTok).
+
+HEARS
+
+Stories about people in need through news and social media.
+
+Friends complaining about not knowing where to donate.
+
+Sustainability initiatives with limited execution.
+
+Praise for efficient digital apps.
+
+DOES
+
+Donates clothes annually with intentional planning.
+
+Researches options but finds them inconvenient.
+
+Shops intentionally every 1–2 months.
+
+Advocates for sustainable practices.
+
+Prefers quick, visual digital interactions.
+
+PAINS
+
+No convenient donation infrastructure on campus.
+
+Transport to off-campus donation sites is time-consuming.
+
+Uncertainty about donation destination.
+
+Overly complex apps.
+
+GAINS
+
+Strong sense of social contribution.
+
+Simple process with visible impact.
+
+Community recognition.
+
+Pleasant, efficient digital experience.
+
+Persona Developed from My Research
+PERSONA: “THE CONSCIOUS DONOR” – CARLOS MÉNDEZ
+
+Avatar: https://link-to-avatar-image-here/
+
+DEMOGRAPHICS
+
+Age: 22
+
+Program: Social Sciences / Humanities
+
+Year: 3rd year
+
+Background: Middle-class urban family
+
+Residence: Off-campus apartment
+
+Academic Status: Good standing, active in campus activities
+
+GOALS
+
+Reduce environmental footprint through practical actions.
+
+Support community through direct contributions.
+
+Turn donation into a habitual routine.
+
+Inspire peers to join sustainability efforts.
+
+See immediate results from his actions.
+
+NEEDS & EXPECTATIONS
+
+Visible, convenient donation points in everyday routes.
+
+Transparent process showing where items go.
+
+Under 10-minute total donation workflow.
+
+Feedback or recognition for contributions.
+
+Simple, visual-first digital interface.
+
+DESIRES & MOTIVATIONS
+
+Generate concrete impact in the university community.
+
+Be perceived as a sustainability leader.
+
+Merge digital comfort with real-world good.
+
+Strengthen sustainable campus culture.
+
+Experience immediate gratification.
+
+PAIN POINTS
+
+No on-campus infrastructure.
+
+Difficult to find legitimate external donation options.
+
+Uncertainty about actual impact.
+
+No feedback loop.
+
+Apps with unnecessary friction.
+
+TECHNICAL ABILITY
+
+Comfort Level: High; digital native.
+
+Interface Preference: Minimalist, intuitive, visual-first.
+
+Social Media: Active on Instagram and TikTok.
+
+App Behavior: Avoids time-consuming sign-ups.
+
+Learning Style: Visual learner.
+
+DEVICES
+
+Primary: Smartphone (Android, ~4+ hours/day)
+
+Secondary: Laptop
+
+Tertiary: Tablet
+
+Wearables: Smartwatch
+
+ENVIRONMENT
+
+Campus Presence: 4–5 days/week (9am–6pm)
+
+Preferred Locations: ML Building, Library, Cafeteria
+
+Social Context: Active in student groups, influential among peers
+
+Values: Sustainability, community support, efficiency, transparency
+
+Behavior Pattern: Responds positively to gamification and social proof
 
 
 ##  Design Thinking Process Reflection
