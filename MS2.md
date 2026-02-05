@@ -141,21 +141,57 @@ Link audio & VIDEO (Into this sharepoint, you will see the corresponding video &
 
 
 
-## Interview Structure - Adrian Velasquez, Problem 2
+## Interview Structure – Adrian Velasquez, Problem 2
+**Interviewer:** Adrian Velasquez  
+**Interviewee:** Natalia Lopez (University Student)  
+**Date:** January 27th, 2026  
+**Objective:** Validate student pain points in buying/selling academic materials and interest in a centralized campus marketplace.
 
-_Interviewer_: Adrian Velasquez
-_Interviewee_: Natalia Lopez (University Student)  
-_Date_: January 27, 2026  
-_Objective_: 
+---
 
-| Question | Purpose |
-|----------|---------|
-| 1.  |  |
-| 2.  |  |
+| Question                                                                      | Purpose                                                   |
+|-------------------------------------------------------------------------------|-----------------------------------------------------------|
+| 1. When was the last time you had to buy course-specific academic materials?  | Understand frequency and context of material purchases    |
+| 2. Where did you look for these materials?                                    | Identify current acquisition channels                     |
+| 3. Have you tried buying secondhand materials before?                         | Measure adoption of reuse behavior                        |
+| 4. What problems have you faced in buying or selling used materials?          | Detect operational and trust barriers                     |
+| 5. Have you ever given up and bought new due to inconvenience?                | Validate inefficiency of current systems                  |
+| 6. How much time do you spend coordinating these transactions?                | Quantify friction in the process                          |
+| 7. Do you trust buying from unknown students?                                 | Measure trust deficit                                     |
+| 8. What concerns do you have when meeting for exchanges?                      | Identify safety and reliability risks                     |
+| 9. What do you do with materials after the semester ends?                     | Understand waste and storage behavior                     |
+| 10. Would you use a university-backed marketplace for materials?              | Validate interest in institutional solution               |
+| 11. What features would make you trust that platform?                         | Define trust-building mechanisms                          |
+| 12. Would campus exclusivity matter to you?                                   | Validate closed-network value                             |
+| 13. How valuable would this platform be to you?                               | Measure perceived value                                   |
+| 14. What would stop you from using it?                                        | Identify adoption barriers                                |
 
-### Audio 
-### Key Insights: 
-### Interviewed Insights
+---
+
+### Audio:
+
+[Link to the audio](https://uniandes-my.sharepoint.com/:f:/g/personal/ls_contreras_uniandes_edu_co/IgDmWQETIlwhQ73Y1Xf_1t6MAVKiNkHTnh3TPxrLm8ycFwc?e=d7sCJq)
+
+---
+
+### Key Insights:
+- Students regularly purchase **mandatory materials** used for only one semester.
+- Existing resale channels (WhatsApp/Facebook) are **disorganized and unreliable**.
+- High **trust deficit** when dealing with unknown peers.
+- Strong interest in a **university-backed centralized platform**.
+- Main value drivers: **time-saving, trust, and accessibility**.
+
+---
+
+### Interviewed Insights:
+
+- **Secondhand buyer:** Tries to buy used materials but often fails due to poor coordination.
+- **Process frustration:** Communication delays and cancellations are common.
+- **Trust needs:** Would trust platform with institutional verification (correo institucional, perfiles claros).
+- **High platform interest:** Would actively use a campus marketplace for buying and selling.
+- **Desired features:** Simple UI, verification, ratings, campus pickup points.
+- **Behavior after semester:** Stores materials unused instead of reselling.
+- **Perceived value:** High usefulness due to cost and time savings.
 
 ## Interview Structure – Luis Sebastian Contreras Diaz, Problem 4
 
