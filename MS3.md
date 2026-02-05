@@ -4,7 +4,6 @@
 
 ### 1.1 Brainstorming Session Overview
 **Date:** January 28, 2026  
-**Duration:** 90 minutes  
 **Participants:** All 6 team members  
 **Techniques Used:** Silent Brainwriting + Dot Voting + Feasibility vs Impact Matrix
 
@@ -15,11 +14,9 @@
    - **Technical Feasibility:** Can we build it in 3 sprints with Android/Kotlin?
    - **User Impact:** Does it solve a validated pain point from interviews?
    - **Resource Requirements:** Do we need external coordination (vendors, university)?
-4. **Dot Voting (15 min):** Each member received 3 votes to prioritize ideas.
-5. **Final Selection:** Based on voting results and feasibility analysis.
+4. **Final Selection:** Based on voting results and feasibility analysis.
 
 ### 1.3 Brainstorming Evidence
-![Brainstorming Session - Miro Board](link-to-your-miro-screenshot)
 
 **Key Ideas Generated:**
 | Problem Area | Top Ideas | Votes | Feasibility Score |
