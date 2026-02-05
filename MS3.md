@@ -321,7 +321,7 @@ David, 21 años, Ciencias Sociales, donante anual.
 ## Empathy Map - Natalia Lopez
 
 
-**Interviewer: ** Adrian Velasquez
+**Interviewer:** Adrian Velasquez
 
 [Link to the Empathy Map](https://app.mural.co/t/adrian6476/m/adrian6476/1770320657519/7395dc670fb5e03b860f34e0190f71c94077e0a8?sender=u10f8cc65c983d1273a8c3276)
 
