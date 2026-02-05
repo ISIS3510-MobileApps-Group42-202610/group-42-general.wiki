@@ -376,7 +376,9 @@ Beyond economic savings, the interviewee expresses motivation driven by environm
 | What type of food would you be most interested in rescuing? | Identify preferred food categories for the solution |
 | Is there anything else you would like to add about this topic? | Allow additional insights or unmet concerns |
 
+### Audio:
 
+[Link to the audio](https://uniandes-my.sharepoint.com/personal/ls_contreras_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fls%5Fcontreras%5Funiandes%5Fedu%5Fco%2FDocuments%2FSeptimo%20Semestre%2FM%C3%B3vil%2FEvidencias%20entrevistas%2FEntrevista%20Food%20Waste%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E0bf44579%2Df637%2D4b6b%2D9e01%2D26f8e37c5e12)
 
 
 
