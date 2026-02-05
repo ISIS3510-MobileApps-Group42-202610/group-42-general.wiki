@@ -107,201 +107,219 @@ We used a **Weighted Decision Matrix** to objectively select the problem:
 ### 3.3 Value Proposition
 "For Uniandes students who need affordable academic materials each semester, UniMarket provides a trusted, campus-exclusive marketplace that saves money, reduces waste, and eliminates the frustration of informal resale channels."
 
----
-
-Individual Contribution: Esteban Hernández
-My Interview Analysis & Empathy Map
+##  Individual Contribution: Esteban Hernández
+### Interview Analysis & Empathy Map
 
 Interview Conducted: David Zapata (University Student)
 Problem Area: Used Clothes and Reuse within University Community
 Date: January 30, 2026
-Audio/Video Evidence: SharePoint Link - David Zapata Interview
 
-Key Insights from My Interview
 
-Annual Donation with Social Purpose: Donates once a year specifically to help people in need.
+### Key Insights from My Interview
 
-Digital Solution Expectations: Prefers a TikTok-like, simple, fast, free interface with minimal text.
+### Annual Donation with Social Purpose:
+     David dona ropa una vez al año con intención de ayudar.
 
-Strategic Location Preference: Suggests ML Building 5th floor as exchange point due to visibility and traffic.
+### Digital Solution Expectations:
+     Quiere una interfaz tipo TikTok: rápida, gratuita, poco texto.
 
-Pragmatic Consumption: Buys clothes every 1–2 months with intentionality, not impulsively.
+### Strategic Location Preference:
+     Piso 5 del ML.
 
-App as Awareness Tool: Sees a campus app as a mechanism to boost student awareness, not only for transactions.
+### Pragmatic Consumption:
+     Compra ropa cada 1–2 meses.
 
-Empathy Map: “The Conscious Donor”
-Based on David Zapata Interview
-WHO IS THE USER?
+### App as Awareness Tool:
+     La ve como herramienta de consciencia colectiva.
 
-David, 21-year-old Social Sciences student who donates clothes annually to help people in need and believes in direct social impact through simple actions.
 
-THINKS & FEELS
-Thinks
+## Empathy Map: The Conscious Donor
+### Based on David Zapata Interview
+### WHO IS THE USER?
 
-“My old clothes could really help someone who needs them more than I do.”
+### LINK: 
+https://app.mural.co/t/estebanterms4560/m/estebanterms4560/1770300264272/facf1cc50548758dab72e9fcac7e820b767f2138?sender=u08d175c5cbed5e66dda49873
 
-“The donation process should be simpler and more visible on campus.”
 
-Feels
 
-Purposeful when donating.
+David, 21 años, Ciencias Sociales, donante anual.
 
-Frustrated by complicated processes.
+### THINKS & FEELS
 
-Socially responsible and eager to create tangible impact.
+### Thinks:
 
-SEES
+   - “Mi ropa usada podría ayudar a alguien.”
 
-Clothes accumulating in his closet each semester.
+   - “La donación debería ser simple y visible.”
 
-Lack of clear donation points on campus.
+### Feels:
 
-Peers discarding wearable items.
+   - Propósito al donar.
 
-Highly successful, simple digital platforms (e.g., TikTok).
+   - Frustración por procesos complejos.
 
-HEARS
+   - Responsabilidad social.
 
-Stories about people in need through news and social media.
 
-Friends complaining about not knowing where to donate.
+### SEES
 
-Sustainability initiatives with limited execution.
+   - Ropa acumulada.
 
-Praise for efficient digital apps.
+   - Falta de puntos de donación.
 
-DOES
+   - Desperdicio de ropa útil.
 
-Donates clothes annually with intentional planning.
+   - Interfaz simple como TikTok.
 
-Researches options but finds them inconvenient.
+### HEARS
 
-Shops intentionally every 1–2 months.
+   - Noticias sobre necesidad.
 
-Advocates for sustainable practices.
+   - Amigos sin saber dónde donar.
 
-Prefers quick, visual digital interactions.
+   - Iniciativas sostenibles sin acción.
 
-PAINS
+   - Elogios a experiencias simples.
 
-No convenient donation infrastructure on campus.
+### DOES
 
-Transport to off-campus donation sites is time-consuming.
+   - Dona anualmente.
 
-Uncertainty about donation destination.
+   - Investiga pero se le complica.
 
-Overly complex apps.
+   - Compra cada 1–2 meses.
 
-GAINS
+   - Promueve sostenibilidad.
 
-Strong sense of social contribution.
+   - Prefiere interacción visual.
 
-Simple process with visible impact.
+### PAINS
 
-Community recognition.
+   - No hay infraestructura en campus.
 
-Pleasant, efficient digital experience.
+   - Llevar ropa toma tiempo.
 
-Persona Developed from My Research
-PERSONA: “THE CONSCIOUS DONOR” – CARLOS MÉNDEZ
+   - No sabe a dónde va la donación.
 
-Avatar: https://link-to-avatar-image-here/
+   - Apps complejas.
 
-DEMOGRAPHICS
+### GAINS
 
-Age: 22
+   - Contribución social.
 
-Program: Social Sciences / Humanities
+   - Proceso claro y simple.
 
-Year: 3rd year
+   - Reconocimiento comunitario.
 
-Background: Middle-class urban family
+   - Experiencia digital buena.
 
-Residence: Off-campus apartment
 
-Academic Status: Good standing, active in campus activities
 
-GOALS
+## Persona Developed from My Research
+### Persona: THE CONSCIOUS DONOR – CARLOS MÉNDEZ
 
-Reduce environmental footprint through practical actions.
+### LINK: 
 
-Support community through direct contributions.
 
-Turn donation into a habitual routine.
+### DEMOGRAPHICS
 
-Inspire peers to join sustainability efforts.
+   - Age: 22
 
-See immediate results from his actions.
+   - Program: Social Sciences / Humanities
 
-NEEDS & EXPECTATIONS
+   - Year: 3rd year
 
-Visible, convenient donation points in everyday routes.
+   - Background: Middle-class
 
-Transparent process showing where items go.
+   - Residence: Off-campus
 
-Under 10-minute total donation workflow.
+   - Academic Status: Good standing
 
-Feedback or recognition for contributions.
+### GOALS
 
-Simple, visual-first digital interface.
+   - Reducir huella ambiental.
 
-DESIRES & MOTIVATIONS
+   - Apoyar comunidad.
 
-Generate concrete impact in the university community.
+   - Simplificar donación.
 
-Be perceived as a sustainability leader.
+   - Inspirar pares.
 
-Merge digital comfort with real-world good.
+   - Ver impacto inmediato.
 
-Strengthen sustainable campus culture.
+### NEEDS & EXPECTATIONS
 
-Experience immediate gratification.
+   - Puntos visibles.
 
-PAIN POINTS
+   - Transparencia.
 
-No on-campus infrastructure.
+   - Proceso <10 minutos.
 
-Difficult to find legitimate external donation options.
+   - Reconocimiento.
 
-Uncertainty about actual impact.
+   - Interfaz simple.
 
-No feedback loop.
+### DESIRES & MOTIVATIONS
 
-Apps with unnecessary friction.
+   - Impacto social.
 
-TECHNICAL ABILITY
+   - Reconocimiento.
 
-Comfort Level: High; digital native.
+   - Comodidad digital.
 
-Interface Preference: Minimalist, intuitive, visual-first.
+   - Campus sostenible.
 
-Social Media: Active on Instagram and TikTok.
+   - Gratificación inmediata.
 
-App Behavior: Avoids time-consuming sign-ups.
+### PAIN POINTS
 
-Learning Style: Visual learner.
+   - Falta de puntos.
 
-DEVICES
+   - Investigación lenta.
 
-Primary: Smartphone (Android, ~4+ hours/day)
+   - Dudas sobre destino.
 
-Secondary: Laptop
+   - Sin retroalimentación.
 
-Tertiary: Tablet
+   - Apps difíciles.
 
-Wearables: Smartwatch
+### TECHNICAL ABILITY
 
-ENVIRONMENT
+   - Comfort Level: Alto
 
-Campus Presence: 4–5 days/week (9am–6pm)
+   - Interface Preference: Minimalista
 
-Preferred Locations: ML Building, Library, Cafeteria
+   - Social Media: Instagram, TikTok
 
-Social Context: Active in student groups, influential among peers
+   - Behavior: Evita registros largos
 
-Values: Sustainability, community support, efficiency, transparency
+   - Learning Style: Visual
 
-Behavior Pattern: Responds positively to gamification and social proof
+### DEVICES
+
+   - Primary: Smartphone
+
+   - Secondary: Laptop
+
+   - Tertiary: Tablet
+
+   - Wearables: Smartwatch
+
+### ENVIRONMENT
+
+   - Campus 4–5 días/semana
+
+   - ML, Biblioteca, Cafetería
+
+   - 2 grupos estudiantiles
+
+   - Valores: sostenibilidad
+
+   - Responde a gamificación
+
+
+
+
 
 
 ##  Design Thinking Process Reflection
