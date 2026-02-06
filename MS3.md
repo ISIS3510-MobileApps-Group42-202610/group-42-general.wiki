@@ -342,6 +342,29 @@ David, 21 años, Ciencias Sociales, donante anual.
 - Desire for smoother, more reliable exchanges
 
 
+## Empathy Map – Danna Lowenstein
+
+**Interviewer:** Adrian Velasquez  
+
+[Link to the Empathy Map](https://app.mural.co/t/empathymap7942/m/empathymap7942/1770336923973/c7439c2d87cb0550103722dbd14280a9466299a4)
+
+### Pains and Gains
+**Pains:**
+- Wasting time waiting for replies that arrive late or never arrive  
+- Stress when academic deadlines are close and she can’t get what she needs  
+- Distrust toward sellers who seem unreliable  
+- Frustration from having to search across multiple WhatsApp groups  
+- Confusion caused by repeated listings with unclear status  
+- Discomfort with negotiating prices or maintaining long conversations  
+
+**Gains:**
+- Quickly obtains academic supplies when transactions go smoothly  
+- Saves money by purchasing used items  
+- Feeling of relief when exchanges are fast and straightforward  
+- Increased confidence when dealing with sellers who respond quickly  
+- Preference for face-to-face exchanges on campus for added security  
+- Motivation to find a centralized platform that everyone uses  
+
 
 ##  Design Thinking Process Reflection
 
