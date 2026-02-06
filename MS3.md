@@ -75,37 +75,6 @@ We used a **Weighted Decision Matrix** to objectively select the problem:
 **Academic Marketplace scored highest (9.85/10)** and was selected as our semester project.
 
 ---
-
-
-## 3. Solution Description
-
-### 3.1 Solution Overview: UniMarket
-**UniMarket** is a campus-exclusive marketplace for buying and selling academic materials (textbooks, lab coats, calculators, lab equipment). It solves the trust and coordination problems of informal channels by providing a verified, structured platform.
-
-### 3.2 Core Features
-
-#### **For Buyers:**
-1. **Course-Based Browsing:** Filter listings by specific courses (MATE-1203, QVTM-1101)
-2. **Verified Sellers:** All users verified with Uniandes email (@uniandes.edu.co)
-3. **Safe Messaging:** In-app chat without sharing personal contact
-4. **Campus Pickup Points:** Designated safe exchange locations (ML, SD, W buildings)
-5. **Ratings & Reviews:** Build trust through transaction history
-
-#### **For Sellers:**
-1. **Easy Listing:** Photo + course + price + description
-2. **Profile Management:** View all posted items with edit/delete options
-3. **Automatic Reposting:** Option to relist items each semester
-4. **Transaction History:** Track all sales and communications
-
-#### **Platform Features:**
-1. **Offline-First Design:** Browse listings without internet connection
-2. **Push Notifications:** Alerts for new messages, price drops
-3. **Search & Filters:** Find specific materials quickly
-4. **Safety Badges:** University-backed verification system
-
-
-### 3.3 Value Proposition
-"For Uniandes students who need affordable academic materials each semester, UniMarket provides a trusted, campus-exclusive marketplace that saves money, reduces waste, and eliminates the frustration of informal resale channels."
 ## Empathy Maps
 ##  Individual Contribution: Esteban Hernández
 ### Interview Analysis & Empathy Map
@@ -527,6 +496,36 @@ Adapt smoothly to university life without unnecessary stress or confusion.
 - Aligned persona needs with UniMarket features.
 
 ---
+
+## 5. Solution Description
+
+### 5.1 Solution Overview: UniMarket
+**UniMarket** is a campus-exclusive marketplace for buying and selling academic materials (textbooks, lab coats, calculators, lab equipment). It solves the trust and coordination problems of informal channels by providing a verified, structured platform.
+
+### 5.2 Core Features
+
+#### **For Buyers:**
+1. **Course-Based Browsing:** Filter listings by specific courses (MATE-1203, QVTM-1101)
+2. **Verified Sellers:** All users verified with Uniandes email (@uniandes.edu.co)
+3. **Safe Messaging:** In-app chat without sharing personal contact
+4. **Campus Pickup Points:** Designated safe exchange locations (ML, SD, W buildings)
+5. **Ratings & Reviews:** Build trust through transaction history
+
+#### **For Sellers:**
+1. **Easy Listing:** Photo + course + price + description
+2. **Profile Management:** View all posted items with edit/delete options
+3. **Automatic Reposting:** Option to relist items each semester
+4. **Transaction History:** Track all sales and communications
+
+#### **Platform Features:**
+1. **Offline-First Design:** Browse listings without internet connection
+2. **Push Notifications:** Alerts for new messages, price drops
+3. **Search & Filters:** Find specific materials quickly
+4. **Safety Badges:** University-backed verification system
+
+
+### 5.3 Value Proposition
+"For Uniandes students who need affordable academic materials each semester, UniMarket provides a trusted, campus-exclusive marketplace that saves money, reduces waste, and eliminates the frustration of informal resale channels."
 
 ##  Design Thinking Process Reflection
 
