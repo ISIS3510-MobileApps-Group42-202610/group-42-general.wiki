@@ -1,6 +1,6 @@
 # Micro Sprint 3 – Defining a Solution: Problem, Solution, Empathy Maps, and Personas
 
-[1. Brainstorming Process](MS3-Brainstorming)
+[MS3-Brainstorming](MS3-Brainstorming)
 
 ## 1. Brainstorming Process
 
