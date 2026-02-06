@@ -188,6 +188,8 @@ David, 21 años, Ciencias Sociales, donante anual.
 ### Persona: THE CONSCIOUS DONOR – CARLOS MÉNDEZ
 
 ### LINK: 
+https://preview--share-the-campus.lovable.app/
+<img width="857" height="894" alt="image" src="https://github.com/user-attachments/assets/9ef76af9-7e3c-4645-a4b4-340a96dd4ccc" />
 
 
 ### DEMOGRAPHICS
