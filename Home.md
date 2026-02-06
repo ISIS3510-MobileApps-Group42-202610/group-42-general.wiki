@@ -1,11 +1,13 @@
-Welcome to the group-42-general wiki!
+# 📘 Welcome to the **group-42-general** Wiki
 
-Here we will have all the deliverables for the course.
+Welcome!  
+Here you will find **all the course deliverables**, organized by sprint.
 
-[Sprint 1](1.Sprint1)
+##  Project Sprints
 
-[Sprint 2]()
+① 📂 **[Sprint 1](1.Sprint1)**  
+② 📂 **Sprint 2** *(coming soon)*  
+③ 📂 **Sprint 3** *(coming soon)*  
+④ 📂 **Sprint 4** *(coming soon)*  
 
-[Sprint 3]()
-
-[Sprint 4]()
+---
