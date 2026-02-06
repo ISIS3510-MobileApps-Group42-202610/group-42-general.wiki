@@ -87,99 +87,68 @@ Date: January 30, 2026
 ### Key Insights from My Interview
 
 ### Annual Donation with Social Purpose:
-    - David dona ropa una vez al año con intención de ayudar.
+David dona ropa una vez al año con intención de ayudar.
 
 ### Digital Solution Expectations:
-     - Quiere una interfaz tipo TikTok: rápida, gratuita, poco texto.
-
+Quiere una interfaz tipo TikTok: rápida, gratuita, poco texto.
 ### Strategic Location Preference:
-     - Piso 5 del ML.
-
+Piso 5 del ML.
 ### Pragmatic Consumption:
-     - Compra ropa cada 1–2 meses.
-
+Compra ropa cada 1–2 meses.
 ### App as Awareness Tool:
-     - La ve como herramienta de consciencia colectiva.
-
+La ve como herramienta de consciencia colectiva.
 
 ## Empathy Map: The Conscious Donor
 ### Based on David Zapata Interview
 ### WHO IS THE USER?
 
-### LINK: 
-https://app.mural.co/t/estebanterms4560/m/estebanterms4560/1770300264272/facf1cc50548758dab72e9fcac7e820b767f2138?sender=u08d175c5cbed5e66dda49873
-
-
-
 David, 21 años, Ciencias Sociales, donante anual.
 
+### LINK: 
+https://app.mural.co/t/estebanterms4560/m/estebanterms4560/1770300264272/facf1cc50548758dab72e9fcac7e820b767f2138?sender=u08d175c5cbed5e66dda49873
+<img width="531" height="742" alt="image" src="https://github.com/user-attachments/assets/69dc9dc9-56bc-40d2-9a92-f2d2cbcd5765" />
+
+
+
 ### THINKS & FEELS
-
 ### Thinks:
-
    - “Mi ropa usada podría ayudar a alguien.”
-
    - “La donación debería ser simple y visible.”
 
 ### Feels:
-
    - Propósito al donar.
-
    - Frustración por procesos complejos.
-
    - Responsabilidad social.
 
-
 ### SEES
-
    - Ropa acumulada.
-
    - Falta de puntos de donación.
-
    - Desperdicio de ropa útil.
-
    - Interfaz simple como TikTok.
 
 ### HEARS
-
    - Noticias sobre necesidad.
-
    - Amigos sin saber dónde donar.
-
    - Iniciativas sostenibles sin acción.
-
    - Elogios a experiencias simples.
 
 ### DOES
-
    - Dona anualmente.
-
    - Investiga pero se le complica.
-
    - Compra cada 1–2 meses.
-
    - Promueve sostenibilidad.
-
    - Prefiere interacción visual.
 
 ### PAINS
-
    - No hay infraestructura en campus.
-
    - Llevar ropa toma tiempo.
-
    - No sabe a dónde va la donación.
-
    - Apps complejas.
 
 ### GAINS
-
    - Contribución social.
-
    - Proceso claro y simple.
-
    - Reconocimiento comunitario.
-
    - Experiencia digital buena.
 
 
@@ -193,101 +162,60 @@ https://preview--share-the-campus.lovable.app/
 
 
 ### DEMOGRAPHICS
-
    - Age: 22
-
    - Program: Social Sciences / Humanities
-
    - Year: 3rd year
-
    - Background: Middle-class
-
    - Residence: Off-campus
-
    - Academic Status: Good standing
 
 ### GOALS
-
    - Reducir huella ambiental.
-
    - Apoyar comunidad.
-
    - Simplificar donación.
-
    - Inspirar pares.
-
    - Ver impacto inmediato.
 
 ### NEEDS & EXPECTATIONS
-
    - Puntos visibles.
-
    - Transparencia.
-
    - Proceso <10 minutos.
-
    - Reconocimiento.
-
    - Interfaz simple.
 
 ### DESIRES & MOTIVATIONS
-
    - Impacto social.
-
    - Reconocimiento.
-
    - Comodidad digital.
-
    - Campus sostenible.
-
    - Gratificación inmediata.
 
 ### PAIN POINTS
-
    - Falta de puntos.
-
    - Investigación lenta.
-
    - Dudas sobre destino.
-
    - Sin retroalimentación.
-
    - Apps difíciles.
 
 ### TECHNICAL ABILITY
-
    - Comfort Level: Alto
-
    - Interface Preference: Minimalista
-
    - Social Media: Instagram, TikTok
-
    - Behavior: Evita registros largos
-
    - Learning Style: Visual
 
 ### DEVICES
-
    - Primary: Smartphone
-
    - Secondary: Laptop
-
    - Tertiary: Tablet
-
    - Wearables: Smartwatch
 
 ### ENVIRONMENT
-
    - Campus 4–5 días/semana
-
    - ML, Biblioteca, Cafetería
-
    - 2 grupos estudiantiles
-
    - Valores: sostenibilidad
-
    - Responde a gamificación
-
 
 ## Empathy Map - Natalia Lopez
 
