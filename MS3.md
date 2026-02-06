@@ -87,19 +87,19 @@ Date: January 30, 2026
 ### Key Insights from My Interview
 
 ### Annual Donation with Social Purpose:
-     David dona ropa una vez al año con intención de ayudar.
+    - David dona ropa una vez al año con intención de ayudar.
 
 ### Digital Solution Expectations:
-     Quiere una interfaz tipo TikTok: rápida, gratuita, poco texto.
+     - Quiere una interfaz tipo TikTok: rápida, gratuita, poco texto.
 
 ### Strategic Location Preference:
-     Piso 5 del ML.
+     - Piso 5 del ML.
 
 ### Pragmatic Consumption:
-     Compra ropa cada 1–2 meses.
+     - Compra ropa cada 1–2 meses.
 
 ### App as Awareness Tool:
-     La ve como herramienta de consciencia colectiva.
+     - La ve como herramienta de consciencia colectiva.
 
 
 ## Empathy Map: The Conscious Donor
