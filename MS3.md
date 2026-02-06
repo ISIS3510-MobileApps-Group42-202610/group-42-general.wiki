@@ -344,7 +344,7 @@ David, 21 años, Ciencias Sociales, donante anual.
 
 ## Empathy Map – Danna Lowenstein
 
-**Interviewer:** Adrian Velasquez  
+**Interviewer:** Juan Sebastián Sánchez
 
 [Link to the Empathy Map](https://app.mural.co/t/empathymap7942/m/empathymap7942/1770336923973/c7439c2d87cb0550103722dbd14280a9466299a4)
 
