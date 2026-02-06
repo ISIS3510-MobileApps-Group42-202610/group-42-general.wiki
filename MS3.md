@@ -106,7 +106,7 @@ We used a **Weighted Decision Matrix** to objectively select the problem:
 
 ### 3.3 Value Proposition
 "For Uniandes students who need affordable academic materials each semester, UniMarket provides a trusted, campus-exclusive marketplace that saves money, reduces waste, and eliminates the frustration of informal resale channels."
-
+## Empathy Maps
 ##  Individual Contribution: Esteban Hernández
 ### Interview Analysis & Empathy Map
 
@@ -365,6 +365,168 @@ David, 21 años, Ciencias Sociales, donante anual.
 - Preference for face-to-face exchanges on campus for added security  
 - Motivation to find a centralized platform that everyone uses  
 
+### Empathy Map – First-Year Student (Marketplace)
+
+**Interviewer:** Luis Sebastián Contreras Díaz
+
+**Empathy Map Link (Mural):**
+[Empathy map](https://app.mural.co/t/moviles6274/m/moviles6274/1770259791419/db232952955817c7795c9ee8ac46ed8bb86634be?sender=uec688d07b455055dbba25619)
+
+**Empathy Map Image:**  
+
+
+<img width="600" alt="Empathy Map First Year" src="https://github.com/user-attachments/assets/2779e49c-f23a-4973-bbcf-92c32ef48db1" />
+
+
+**User Profile:**  
+- Name: Laura Gómez  
+- Age: 18  
+- Role: First-year undergraduate student  
+- University: Universidad de los Andes  
+
+#### THINKS
+- “I don’t want to make a mistake in my first semester.”
+- “Everyone else seems to know how this works.”
+- “What if I get scammed?”
+- “I need this material fast or I’ll fall behind.”
+- “Buying new feels safer, but it’s too expensive.”
+
+#### SEES
+- WhatsApp groups full of messages and noise.
+- Instagram posts with missing or unclear information.
+- Older students navigating resale confidently.
+- High prices in official bookstores.
+- Classmates already having materials.
+
+#### FEELS
+- Anxiety about starting university.
+- Overwhelmed by information overload.
+- Insecure contacting unknown sellers.
+- Pressure due to deadlines.
+- Relief when receiving clear guidance.
+
+#### DOES
+- Joins multiple WhatsApp and Facebook groups.
+- Asks classmates where to buy materials.
+- Sends messages but hesitates to follow up.
+- Waits long periods for responses.
+- Ends up buying new materials due to urgency.
+
+#### PAINS
+- Academic materials are expensive when bought new.
+- Informal channels are disorganized.
+- Difficulty trusting unknown sellers.
+- Fear of buying the wrong edition.
+- Coordination takes too much time.
+- No official university-endorsed marketplace.
+
+#### GAINS
+- Saves money when exchanges work well.
+- Gains confidence after successful transactions.
+- Values centralized, trusted platforms.
+---
+## Persona Profiles:
+### Persona Profile – First-Year Student (Marketplace)
+By: Luis Sebastián Contreras Diaz.
+**Persona Diagram (draw.io):**  
+https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&highlight=0000ff&layers=1&nav=1&dark=auto#G1qTJf2_NLbfphaxTCsWsD2TkBi9PDHtf0
+
+**Persona Image:**  
+<img width="600" alt="Persona_ First-Year Student drawio" src="https://github.com/user-attachments/assets/cb3451d7-ecb2-480c-be0e-630de81601be" />
+
+
+**Name:** Laura Gómez  
+**Age:** 18  
+**Gender:** Female  
+**Role:** First-year undergraduate student  
+**University:** Universidad de los Andes  
+
+---
+
+### Persona Goals  
+
+
+- **Goal 1**  
+Get mandatory academic materials on time and at an affordable price.
+
+- **Goal 2**  
+Adapt smoothly to university life without unnecessary stress or confusion.
+
+---
+
+### Needs & Expectations
+
+**From Goal 1**
+- Find required textbooks, calculators, lab coats, and materials quickly.
+- Access affordable alternatives to buying new materials.
+- Trust that materials are correct and approved for her courses.
+
+**From Goal 2**
+- Feel guided and supported as a new student.
+- Avoid wasting time with unreliable systems.
+- Use simple, intuitive, beginner-friendly tools.
+
+---
+
+### Desires & Motivations
+- Save money and avoid unnecessary expenses.
+- Feel independent managing academic responsibilities.
+- Avoid feeling lost compared to older students.
+- Feel confident making smart academic decisions.
+
+---
+
+### Why?
+- Facing many changes at once (new environment, responsibilities, demands).
+- Lacks experience with informal resale systems.
+- Wants to avoid mistakes that affect performance.
+- Values clarity and certainty over risk.
+
+---
+
+### Pain Points
+- High cost of new academic materials.
+- Disorganized WhatsApp and Facebook groups.
+- Difficulty trusting unknown sellers.
+- Fear of wrong editions or incorrect materials.
+- Time-consuming coordination.
+- No official, university-endorsed marketplace.
+
+---
+
+### Environment
+
+**Social**
+- Mostly interacts with first-year students.
+- Relies on classmates and orientation groups.
+- Limited access to senior student networks.
+
+**Physical**
+- Campus classrooms, library, study areas.
+- Lives at home or in shared student housing.
+
+---
+
+### Technical Ability
+- Comfortable using mobile apps.
+- Familiar with Instagram, WhatsApp, TikTok.
+- Expects fast and simple interfaces.
+- Low tolerance for complex workflows.
+
+---
+
+### Devices
+- Smartphone (primary).
+- Laptop for academic work.
+
+---
+
+### Contribution Summary
+- Developed the First-Year Student empathy map.
+- Synthesized interview insights into actionable design inputs.
+- Aligned persona needs with UniMarket features.
+
+---
 
 ##  Design Thinking Process Reflection
 
