@@ -83,74 +83,58 @@ Interview Conducted: David Zapata (University Student)
 Problem Area: Used Clothes and Reuse within University Community
 Date: January 30, 2026
 
-
-## Key Insights from My Interview
-
-### Annual Donation with Social Purpose:
-   David dona ropa una vez al año con intención de ayudar.
-
-### Digital Solution Expectations:
-   Quiere una interfaz tipo TikTok: rápida, gratuita, poco texto.
-### Strategic Location Preference:
-   Piso 5 del ML.
-### Pragmatic Consumption:
-   Compra ropa cada 1–2 meses.
-### App as Awareness Tool:
-   La ve como herramienta de consciencia colectiva.
+#### Key Insights from My Interview:
+1. **Annual Donation with Social Purpose:** David donates clothes once a year with clear altruistic intent to assist people in need.
+2. **Digital Solution Expectations:** Explicitly requested a "TikTok-like" interface—simple, fast, free, and minimal text.
+3. **Strategic Location Preference:** Proposed ML Building 5th floor as the ideal exchange point due to high visibility and traffic.
+4. **Pragmatic Consumption Pattern:** Buys new clothes every 1–2 months based on specific needs, suggesting intentional rather than impulsive shopping.
+5. **App as Community Awareness Tool:** Views a campus app not just as a transactional platform but as a means to increase collective student awareness about sustainable consumption.
 
 ## Empathy Map: The Conscious Donor
 ### Based on David Zapata Interview
-### WHO IS THE USER?
-
-David, 21 años, Ciencias Sociales, donante anual.
+#### WHO IS THE USER?
+David, 21-year-old Social Sciences student who donates clothes annually to help people in need. Believes in direct social impact through simple, tangible actions.
 
 ### LINK: 
 https://app.mural.co/t/estebanterms4560/m/estebanterms4560/1770300264272/facf1cc50548758dab72e9fcac7e820b767f2138?sender=u08d175c5cbed5e66dda49873
 <img width="531" height="742" alt="image" src="https://github.com/user-attachments/assets/69dc9dc9-56bc-40d2-9a92-f2d2cbcd5765" />
 
+#### THINKS & FEELS:
+- **Thinks:** "My old clothes could really help someone who needs them more than I do."
+- **Thinks:** "The donation process should be simpler and more visible on campus."
+- **Feels:** Purposeful and socially responsible when donating.
+- **Feels:** Frustrated when donation processes are unnecessarily complicated.
 
+#### SEES:
+- Clothes accumulating in his closet each semester without convenient disposal options.
+- Lack of clear, visible donation points on campus.
+- Peers discarding wearable items instead of donating them.
+- Successful digital platforms (like TikTok) with simple, engaging interfaces.
 
-### THINKS & FEELS
-### Thinks:
-   - “Mi ropa usada podría ayudar a alguien.”
-   - “La donación debería ser simple y visible.”
+#### HEARS:
+- News and social media stories about people in need.
+- Friends complaining about "not knowing where to donate things."
+- University announcements about sustainability initiatives with little visible action.
+- Praise for digital experiences that are fast, intuitive, and visually engaging.
 
-### Feels:
-   - Propósito al donar.
-   - Frustración por procesos complejos.
-   - Responsabilidad social.
+#### DOES:
+- Plans and executes clothing donations once per year (intentional, not impulsive).
+- Researches donation options but often finds them inconvenient or time-consuming.
+- Shops for new clothes intentionally every 1–2 months based on specific needs.
+- Advocates for sustainable practices within his social circle.
+- Prefers digital interactions that are quick, visual, and require minimal reading.
 
-### SEES
-   - Ropa acumulada.
-   - Falta de puntos de donación.
-   - Desperdicio de ropa útil.
-   - Interfaz simple como TikTok.
+#### PAINS:
+- No convenient on-campus donation infrastructure.
+- Significant time investment required to transport items to off-campus locations.
+- Uncertainty about where donations actually go and who benefits.
+- Overly complex digital platforms with excessive text and complicated navigation.
 
-### HEARS
-   - Noticias sobre necesidad.
-   - Amigos sin saber dónde donar.
-   - Iniciativas sostenibles sin acción.
-   - Elogios a experiencias simples.
-
-### DOES
-   - Dona anualmente.
-   - Investiga pero se le complica.
-   - Compra cada 1–2 meses.
-   - Promueve sostenibilidad.
-   - Prefiere interacción visual.
-
-### PAINS
-   - No hay infraestructura en campus.
-   - Llevar ropa toma tiempo.
-   - No sabe a dónde va la donación.
-   - Apps complejas.
-
-### GAINS
-   - Contribución social.
-   - Proceso claro y simple.
-   - Reconocimiento comunitario.
-   - Experiencia digital buena.
-
+#### GAINS:
+- Strong sense of social contribution and personal purpose.
+- Simplified donation process with transparent impact tracking.
+- Community recognition for sustainable behavior.
+- Efficient, enjoyable digital experiences that respect his time.
 
 
 ## Persona Esteban Hernandez
@@ -169,53 +153,53 @@ https://preview--share-the-campus.lovable.app/
    - Residence: Off-campus
    - Academic Status: Good standing
 
-### GOALS
-   - Reducir huella ambiental.
-   - Apoyar comunidad.
-   - Simplificar donación.
-   - Inspirar pares.
-   - Ver impacto inmediato.
+#### GOALS:
+- Reduce personal environmental footprint through actionable, measurable steps.
+- Support the local community through direct, tangible contributions.
+- Simplify the donation process to make sustainable behavior habitual rather than exceptional.
+- Inspire peers to participate in campus sustainability initiatives.
+- Experience immediate, visible results from socially conscious actions.
 
-### NEEDS & EXPECTATIONS
-   - Puntos visibles.
-   - Transparencia.
-   - Proceso <10 minutos.
-   - Reconocimiento.
-   - Interfaz simple.
+#### NEEDS & EXPECTATIONS:
+- Visible, convenient donation points integrated into daily campus routes.
+- Complete transparency about where donations go and who benefits.
+- Minimal time investment—any process should take under 10 minutes.
+- Social recognition or feedback mechanism for contributions.
+- Digital interfaces as simple and engaging as preferred social media apps.
 
-### DESIRES & MOTIVATIONS
-   - Impacto social.
-   - Reconocimiento.
-   - Comodidad digital.
-   - Campus sostenible.
-   - Gratificación inmediata.
+#### DESIRES & MOTIVATIONS:
+- Create tangible social impact within his immediate university community.
+- Be recognized as a sustainability leader among his social circle.
+- Combine digital convenience with real-world positive action.
+- Actively participate in building a more sustainable campus culture.
+- Experience immediate gratification from doing good.
 
-### PAIN POINTS
-   - Falta de puntos.
-   - Investigación lenta.
-   - Dudas sobre destino.
-   - Sin retroalimentación.
-   - Apps difíciles.
+#### PAIN POINTS:
+- Complete absence of clear on-campus donation infrastructure.
+- Time-consuming research required to find legitimate off-campus options.
+- Uncertainty about donation destinations and actual social impact.
+- Lack of immediate feedback or recognition in current donation processes.
+- Overly complex digital platforms that require significant cognitive effort.
 
-### TECHNICAL ABILITY
-   - Comfort Level: Alto
-   - Interface Preference: Minimalista
-   - Social Media: Instagram, TikTok
-   - Behavior: Evita registros largos
-   - Learning Style: Visual
+#### TECHNICAL ABILITY:
+- **Comfort Level:** High—digital native completely comfortable with mobile technology.
+- **Interface Preference:** Minimalist, intuitive, visual-first interfaces.
+- **Social Media Usage:** Active on Instagram and TikTok (strong preference for short-form content).
+- **App Behavior:** Immediately skeptical of apps requiring lengthy sign-ups or complex navigation.
+- **Learning Style:** Visual learner who prefers demonstrations over written instructions.
 
-### DEVICES
-   - Primary: Smartphone
-   - Secondary: Laptop
-   - Tertiary: Tablet
-   - Wearables: Smartwatch
+#### DEVICES:
+- **Primary:** Smartphone (Android, uses daily for 4+ hours).
+- **Secondary:** Laptop for academic work and research.
+- **Tertiary:** Tablet for media consumption and entertainment.
+- **Wearables:** Smartwatch for notifications and health tracking.
 
-### ENVIRONMENT
-   - Campus 4–5 días/semana
-   - ML, Biblioteca, Cafetería
-   - 2 grupos estudiantiles
-   - Valores: sostenibilidad
-   - Responde a gamificación
+#### ENVIRONMENT:
+- **Campus Presence:** 4-5 days per week, primarily between 9am-6pm.
+- **Preferred Locations:** ML Building (social hub), Main Library, Central Cafeteria.
+- **Social Context:** Active in 2 student groups, influential within his immediate friend circle.
+- **Core Values:** Sustainability, community support, efficiency, transparency.
+- **Behavior Patterns:** Responds positively to gamification and social proof elements.
 
 ## Empathy Map - Natalia Lopez
 
