@@ -1,5 +1,4 @@
-# MS7  
----
+
 # 1. Value Proposition 
 
 Before this deliverable, the value proposition of UniMarket was defined as a campus-exclusive marketplace designed to help university students buy and sell second-hand academic materials in a structured and trusted environment. The platform addresses the inefficiencies of informal channels such as WhatsApp or Facebook groups by introducing verified users, organized listings, and safer coordination mechanisms. By doing so, UniMarket helps students reduce the cost of academic materials, find required items more efficiently, and interact within a trusted university community.
