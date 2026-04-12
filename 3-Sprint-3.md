@@ -8,7 +8,7 @@ Our goal is not to make the whole application fully offline. Instead, we define 
 
 ## Why this strategy is necessary
 
-From Sprint 1, UniMarket already identified weak connectivity, graceful degradation, cached listings, queued actions, and resilient messaging as relevant quality scenarios. From Sprint 2, the Android client already includes Home, Listing Detail, Messages, Chat, Create Listing, analytics, and temporary image handling. Sprint 3 extends those existing flows with explicit eventual connectivity behavior instead of treating connectivity failures as generic errors. :contentReference[oaicite:0]{index=0} :contentReference[oaicite:1]{index=1}
+From Sprint 1, UniMarket already identified weak connectivity, graceful degradation, cached listings, queued actions, and resilient messaging as relevant quality scenarios. From Sprint 2, the Android client already includes Home, Listing Detail, Messages, Chat, Create Listing, analytics, and temporary image handling. Sprint 3 extends those existing flows with explicit eventual connectivity behavior instead of treating connectivity failures as generic errors. 
 
 ## Strategy by functionality type
 
